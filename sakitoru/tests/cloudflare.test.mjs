@@ -58,3 +58,17 @@ test('ordinary VIP titles disclose only count and cover; media requires active V
  assert.equal((await handle(new Request(base+url,{headers:{cookie}}),env)).status,404);
  DB.sql.close();
 });
+test('hashed owner identity grants only designated authenticated account and prevents self suspension',async()=>{
+ const {createHash}=await import('node:crypto'),DB=database(),base='https://mur.test',env={DB,ASSETS:{fetch:()=>new Response('ok')}};
+ const sign=async name=>{let r=await handle(new Request(base+'/api/auth/register',{method:'POST',headers:{origin:base,'content-type':'application/json'},body:JSON.stringify({username:name,password:'secure-local-test-password'})}),env);assert.equal(r.status,201);return {id:(await r.json()).userId,cookie:r.headers.get('set-cookie').split(';')[0]}};
+ const owner=await sign('the_owner'),reader=await sign('the_reader');
+ env.ADMIN_USER_ID_SHA256=createHash('sha256').update('sakitoru-owner:'+owner.id).digest('hex');
+ const call=(path,user,data)=>handle(new Request(base+path,{method:data?'POST':'GET',headers:{cookie:user.cookie,...(data?{origin:base,'content-type':'application/json'}:{})},...(data?{body:JSON.stringify(data)}:{})}),env);
+ assert.equal((await (await call('/api/account',owner)).json()).isAdmin,true);
+ assert.equal((await (await call('/api/account',reader)).json()).isAdmin,false);
+ assert.equal((await call('/api/admin/users',owner)).status,200);
+ assert.equal((await call('/api/admin/users',reader)).status,403);
+ assert.equal((await call('/api/admin/users',owner,{id:owner.id,suspended:true})).status,400);
+ assert.equal((await call('/api/admin/users',owner,{id:reader.id,suspended:true})).status,200);
+ DB.sql.close();
+});

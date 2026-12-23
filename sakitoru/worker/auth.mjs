@@ -1,4 +1,4 @@
-import {pbkdf2,scrypt} from 'node:crypto';
+import {pbkdf2,scrypt,createHash} from 'node:crypto';
 const enc=new TextEncoder();
 const hex=b=>Array.from(new Uint8Array(b),x=>x.toString(16).padStart(2,'0')).join('');
 export const digest=async s=>hex(await crypto.subtle.digest('SHA-256',enc.encode(s)));
@@ -17,7 +17,15 @@ export async function verifyPassword(password,salt,stored){
 export function equal(a,b){if(typeof a!=='string'||typeof b!=='string')return false;let diff=a.length^b.length;for(let i=0;i<Math.max(a.length,b.length);i++)diff|=(a.charCodeAt(i)||0)^(b.charCodeAt(i)||0);return diff===0}
 export async function readJSON(req,max=4096){if(Number(req.headers.get('content-length')||0)>max)throw Error('too_large');const reader=req.body?.getReader();let text='',size=0;const decoder=new TextDecoder();if(!reader)throw Error('body');while(true){const {done,value}=await reader.read();if(done)break;size+=value.length;if(size>max){await reader.cancel();throw Error('too_large')}text+=decoder.decode(value,{stream:true})}return JSON.parse(text+decoder.decode())}
 export async function identity(req,env){const token=req.headers.get('cookie')?.match(/(?:^|;\s*)__Host-mur_session=([a-f0-9]{64})(?:;|$)/)?.[1];if(!token||!env.DB)return null;return env.DB.prepare('SELECT u.id,u.username,u.suspended FROM auth_sessions s JOIN auth_users u ON u.id=s.user_id WHERE s.token_hash=? AND s.expires_at>? AND u.suspended=0').bind(await digest(token),stamp()).first()}
-export const owner=(u,env)=>!!u&&!!env.ADMIN_USER_ID&&u.id===env.ADMIN_USER_ID;
+// Production may store a one-way, domain-separated digest rather than exposing the owner's UUID in public Git.
+export function owner(u,env){
+ if(!u||typeof u.id!=='string')return false;
+ if(env.ADMIN_USER_ID_SHA256){
+  if(!/^[a-f0-9]{64}$/.test(env.ADMIN_USER_ID_SHA256))return false;
+  return equal(createHash('sha256').update('sakitoru-owner:'+u.id).digest('hex'),env.ADMIN_USER_ID_SHA256);
+ }
+ return !!env.ADMIN_USER_ID&&equal(u.id,env.ADMIN_USER_ID);
+}
 const cookie=(token,age)=>`__Host-mur_session=${token}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=${age}`;
 async function limited(env,key,max){const time=stamp();const r=await env.DB.prepare('INSERT INTO auth_limits(key,count,expires_at) VALUES(?,1,?) ON CONFLICT(key) DO UPDATE SET count=CASE WHEN expires_at<=? THEN 1 ELSE count+1 END,expires_at=CASE WHEN expires_at<=? THEN excluded.expires_at ELSE expires_at END RETURNING count').bind(key,time+900,time,time).first();return r.count>max}
 async function session(env,id){const token=random();await env.DB.prepare('INSERT INTO auth_sessions(token_hash,user_id,expires_at) VALUES(?,?,?)').bind(await digest(token),id,stamp()+604800).run();return cookie(token,604800)}

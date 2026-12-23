@@ -6,5 +6,5 @@
   "assets": {"directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*"]},
   "d1_databases": [{"binding": "DB", "database_name": "sakitoru", "database_id": "ad50ec43-364a-4862-9f63-337dc5131821", "migrations_dir": "migrations"}],
   "r2_buckets": [{"binding": "MEDIA", "bucket_name": "sakitoru-media"}],
-  "vars": {"ADMIN_USER_ID": ""}
+  "vars": {"ADMIN_USER_ID_SHA256": "76d910306c13adafd931aded2e25d47424926d1d43955dc1e3d6487d0f186b6a"}
 }

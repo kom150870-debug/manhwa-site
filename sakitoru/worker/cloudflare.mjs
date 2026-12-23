@@ -27,7 +27,7 @@ async function contentApi(req,env,u){const path=new URL(req.url).pathname;
   const obj=await env.MEDIA.get(id);return obj?new Response(req.method==='HEAD'?null:obj.body,{headers:{'Content-Type':obj.httpMetadata.contentType,'Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff'}}):reply({error:'not_found'},404);
  }
  if(path==='/api/admin/users'&&req.method==='GET'){if(!owner(u,env))return reply({error:'admin_required'},403);return reply({users:(await env.DB.prepare('SELECT u.id,u.username,u.suspended,p.display_name,v.expires_at FROM auth_users u LEFT JOIN profiles p ON p.user_id=u.id LEFT JOIN vip_memberships v ON v.user_id=u.id ORDER BY u.created_at DESC LIMIT 200').all()).results})}
- if(path==='/api/admin/users'&&req.method==='POST'){if(!owner(u,env))return reply({error:'admin_required'},403);const d=await readJSON(req);if(typeof d.id!=='string'||typeof d.suspended!=='boolean'||d.id===env.ADMIN_USER_ID)return reply({error:'invalid_input'},400);await env.DB.batch([env.DB.prepare('UPDATE auth_users SET suspended=? WHERE id=?').bind(d.suspended?1:0,d.id),env.DB.prepare('DELETE FROM auth_sessions WHERE user_id=?').bind(d.id)]);return reply({saved:true})}
+ if(path==='/api/admin/users'&&req.method==='POST'){if(!owner(u,env))return reply({error:'admin_required'},403);const d=await readJSON(req);if(typeof d.id!=='string'||typeof d.suspended!=='boolean'||owner({id:d.id},env))return reply({error:'invalid_input'},400);await env.DB.batch([env.DB.prepare('UPDATE auth_users SET suspended=? WHERE id=?').bind(d.suspended?1:0,d.id),env.DB.prepare('DELETE FROM auth_sessions WHERE user_id=?').bind(d.id)]);return reply({saved:true})}
  return null;
 }
 export async function handle(req,env){const path=new URL(req.url).pathname;
