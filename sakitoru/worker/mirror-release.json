@@ -1,0 +1,783 @@
+{
+  "assets": {
+    "271cc11e-6498-58ac-af41-fc9aee165061": {
+      "sha256": "8d7ed52779b917e270a915f5a16851a761173449082355ccd26dedcb1be0c010",
+      "bytes": 50478
+    },
+    "61d7e880-4561-5ab5-abb5-4779db2e1252": {
+      "sha256": "1f4a5537c8fe3325748b886966461d97dea6318bee656336aa5f9d7ee077c62d",
+      "bytes": 52463
+    },
+    "585f6e10-d335-5612-9e5b-fccc01dcffa5": {
+      "sha256": "88fc7cf508beb5b650552f29618c043b2ab5682c032742c97e22fab20d78d48b",
+      "bytes": 541345
+    },
+    "cf226a87-08c9-5afe-a8bf-7f5f93200fdf": {
+      "sha256": "9d3c92ed8cd37dfa66e69e0ffff0379598ab075114cd4c2bc6db0bd9d0943051",
+      "bytes": 531257
+    },
+    "32fbd3de-67f4-5d9d-84a1-639859903d94": {
+      "sha256": "7dc379aba3680edb0397201ab4031b8000d7d0ae3a3744824eb019779f451e1e",
+      "bytes": 382799
+    },
+    "13e83e75-15cf-5100-8505-5150613c7f27": {
+      "sha256": "bae405f4518544b8f21da9311af5abfec27ff3b95301eb08c3d22229da7850e4",
+      "bytes": 220239
+    },
+    "2c7be849-da99-597d-a2f2-e7e8e0a64afc": {
+      "sha256": "69577ef159ac9fce92b0b4ce5f532b63b01cb38e67e9ca7cd01cdea6c8a3eb84",
+      "bytes": 669008
+    },
+    "58c98ede-8084-5b3c-a297-451ac2726050": {
+      "sha256": "1c8e86decc0db7618c065ec01e1f1a732a84f81c33f4bf9fcf502b21b4c6bb17",
+      "bytes": 554942
+    },
+    "a033df42-98fa-5743-9a27-400767c43ab9": {
+      "sha256": "d8c6c7c7867c0ab8634b5a1ea30fe4c891e000ef032153a0c347992f3469b428",
+      "bytes": 539218
+    },
+    "232f3515-c0f1-5205-bdd0-19f34f0705a0": {
+      "sha256": "7b61fe54890c6387f2c774c580e30907d32b87fef287043bc3775bc4d4170717",
+      "bytes": 520134
+    },
+    "021eb0fc-04e9-5a6d-8f18-763c210f7ea1": {
+      "sha256": "1d95fcb4abc3c5402f78d446663e0a739177806a7df910fd1c3a75a736424a89",
+      "bytes": 444083
+    },
+    "3cb78613-ce33-5ecd-9748-0077c1e50a6e": {
+      "sha256": "ac384e57d026d292cb439076856525c9c3bd2a2f9fd7c574b08bcd78314873ba",
+      "bytes": 178288
+    },
+    "c463ad4e-4a88-56da-9c7d-b57e7f8a2757": {
+      "sha256": "0d15cee8654a7936f272007f1475c3a963eaf569cd14c4f18716a921f731b327",
+      "bytes": 124001
+    },
+    "2f7ebaa3-86f0-5cb9-8372-f7b6076ad252": {
+      "sha256": "b6cef7ca909e406b4e24ddbe8d5323796337db3a773da2a9896bba1fcc31f2e8",
+      "bytes": 363648
+    },
+    "2133bc6c-905e-5519-b76e-1e040785c232": {
+      "sha256": "f79bc5d07a922510b7e03419012ee6375c0ecf9cebc5d3da54751a0bf245a3d7",
+      "bytes": 348124
+    },
+    "c7f82f97-50a6-5f20-9d30-3f76b9664710": {
+      "sha256": "91efff6377fd26194e6d0aacc7dedfc509d0a4d054d975e5cf3723591e9977c6",
+      "bytes": 328948
+    },
+    "78b8fbba-f990-5e9c-a7ff-e7a6a48c2372": {
+      "sha256": "0f349fd0c7af1f4f5fc9879f525648ebeb1f8893688ff626084e3924424bda74",
+      "bytes": 416084
+    },
+    "0c752fc2-6fe5-5ff1-b18c-eafbcff45ae1": {
+      "sha256": "8bf7c1fca644a1135e1f77107db0a10d72a754069abdb464a215adfa605550d9",
+      "bytes": 169063
+    },
+    "7d029d44-d0b6-5551-a2f9-2d2f2c626334": {
+      "sha256": "4350902217b4adeda9031a7d3939643c19bab8a62f8b8bb7f3a82249b8a9e1fd",
+      "bytes": 764602
+    },
+    "190455ce-36ca-5b0f-a0d4-07af53e741f4": {
+      "sha256": "3d48f6116d5462a1805bb1248957bfe235aa05a7180cc665af7ec763489d853c",
+      "bytes": 556795
+    },
+    "c9f7aba5-0d97-5d29-bb9d-40d87b5b900c": {
+      "sha256": "f6179ee39f687a290a179601be2ee8cd266307422b94e9f5bc9ac4e62095054b",
+      "bytes": 578927
+    },
+    "e1fe4b88-6b37-511c-8c55-7b3bffe48779": {
+      "sha256": "aba01d03307bbe7efada68effddff4140171061557b5ffeb0df046dbdf085c45",
+      "bytes": 576160
+    },
+    "51564651-4bcf-5ffa-b970-9aa5b4314ab0": {
+      "sha256": "b092f49cac14dcc9ae74597de9e8c26a4cb435b50b4801b8916a88e95128370c",
+      "bytes": 671620
+    },
+    "18da1620-1052-5d87-910c-1d6f3cbce7fd": {
+      "sha256": "096891ec61e1e93531242e7aa5db44de7ed24d46af5aaf42bc1d6b60b8513aee",
+      "bytes": 90013
+    },
+    "344af9da-e595-58b3-b723-348b8f66351a": {
+      "sha256": "4e0b028583a1e47cfcb080db4710d75fe2f8927a2ed8fb7e5f129385ff031c17",
+      "bytes": 277428
+    },
+    "b2fb19f9-465f-5af2-8d57-8737da5d0ec7": {
+      "sha256": "b038ce8d6f158c4b86a245b476636babda8fe4e8341b184ff7d7540739038b7d",
+      "bytes": 234857
+    },
+    "2525155e-5722-5770-b139-7d29a8481bba": {
+      "sha256": "e3f32c90215bf25b69900ff204ff8d259ca2f74dd20d5797686780d5a36df8c0",
+      "bytes": 280369
+    },
+    "bbfb5e02-8829-53f4-853c-94164213d917": {
+      "sha256": "049a8bf8f5b7dffcffe67b0e6ade5016b08a13a35b92a416ae9ad35e8486b1f6",
+      "bytes": 96530
+    },
+    "9f87be89-535d-529d-8bb6-18eea7783451": {
+      "sha256": "cf1429dd7b0edc2dc2701b2e9a8585ba6e1cdaa3dc559af46bc413a93f52884c",
+      "bytes": 209688
+    },
+    "815e4de5-a340-5d8d-86a7-14e7f5244535": {
+      "sha256": "94f8be1fc6278549a104efbc3bb5f44ff8b0953dba340acbc9af31ad57de42d3",
+      "bytes": 228857
+    },
+    "59b1b53e-a6f9-5727-a106-07e286e52949": {
+      "sha256": "ad3b6d520b751bebaeee0bac4aac645fff4bfbbac43b23aea8b98494de6c5a0f",
+      "bytes": 189455
+    },
+    "eadd803f-f422-592f-9da8-f23e8bfd4b01": {
+      "sha256": "bf2535da0d6cb589233b72c21d257c6ed80d2b00ca648f35030671c1f12cfe98",
+      "bytes": 111814
+    },
+    "fdd67ee2-f14f-5a6e-ae2d-5e4fcd4adcca": {
+      "sha256": "61c80a93bf3ad0e759c112bd41500fcd9f3a83ff7b821dd1283ec9dd6dcd2c35",
+      "bytes": 350443
+    },
+    "86839630-0567-5428-b261-bb623c776131": {
+      "sha256": "f7073591d0889277155732d337d12537c33218ad2e88916238ebd41766acaf6a",
+      "bytes": 284423
+    },
+    "3b3dbe09-62dd-59f6-a62c-95740f8d474e": {
+      "sha256": "ae843c97313c277744d8102502a73ed815b3a29fc223942ba8154646744c0200",
+      "bytes": 297461
+    },
+    "aef11437-2379-5c7b-9283-3574a582b8a0": {
+      "sha256": "0d21fe332ea122aec4a401c554508fb549b048ff8d92c2e9a9c3f171bacd41bb",
+      "bytes": 97536
+    },
+    "92b7ca24-3b60-534a-a96f-22b274034755": {
+      "sha256": "adeef872665b319d93a3c4b610b15800194f67a29f58bcfc5aec84e98d866704",
+      "bytes": 225010
+    },
+    "9675cfe4-49e9-5040-8f80-e22bf0abcf43": {
+      "sha256": "449ccc62226431ee288636109faa1b91c1d65ea5da4694ccb6171cf9d6bc2385",
+      "bytes": 281818
+    },
+    "bca67b12-b429-5560-950b-ac9366e62811": {
+      "sha256": "7faaef0f2b9cf9000bd68329c85ec8f4742b4421329dcaaf250426b67e086f03",
+      "bytes": 299272
+    },
+    "cf355d0d-f82c-5322-8ae9-e3c759e073ab": {
+      "sha256": "5d5a975c04dd57b25e6c9ec526ca656e029be42eeae225ed6619e33990ad0e7b",
+      "bytes": 61788
+    },
+    "b0bf5a5f-dfab-5a53-8151-c0f6cd55da4e": {
+      "sha256": "c1891845964037c50e67c7cec497256e17ed4b2c7f5cb8262f21a6c242a77362",
+      "bytes": 105864
+    },
+    "38b11499-89b6-53ee-972f-23ea65179650": {
+      "sha256": "da5639fdc0e91dccbcda74ad25315b6046c69552d482203697f13a133f4ddb64",
+      "bytes": 447251
+    },
+    "e3215cb3-f919-5d19-8033-127e2913bca7": {
+      "sha256": "6aff20c0acda377b7897c86edcb350ff4ac0d067d248496ff64ecdc66b13dda9",
+      "bytes": 427656
+    },
+    "c35e197d-fe87-5b4f-bae2-b4feb6779e3a": {
+      "sha256": "3b595629e22e916dabfd9ad234e4a29c098a5bd86fc9466ae7d29ff32f11214f",
+      "bytes": 507872
+    },
+    "6976fb01-1246-5919-9aa7-4b09503a8483": {
+      "sha256": "cc4297eb3338dbfd827ff20805e055125baf6dc29f1f6a311d58d099a39d9d8e",
+      "bytes": 522785
+    },
+    "07faae44-9aab-59dd-a343-4c919a2f2ad5": {
+      "sha256": "f09161b979f31d927bdcf696ced1ff163445812ae23f28fd0d56e7a379d36e23",
+      "bytes": 519647
+    },
+    "c7c58964-9b9d-5764-b736-fb6bc2d8d857": {
+      "sha256": "b22fc4f472e36e92a0de50ce3547a3a73a58a7b1e6cc1d2a30b861381325968c",
+      "bytes": 531028
+    },
+    "c5ccc5d0-bd29-5d2d-9fc8-2b25456781fc": {
+      "sha256": "794891ccb92ea63e57bf10aa9a108754c81f5a4e47780da11688d8ece5b4a5ed",
+      "bytes": 104142
+    },
+    "c14a2a5c-3ecc-5229-bec0-645ed50392df": {
+      "sha256": "c7e69486ef6e044eb4bdfee91dda8443cca22033bebe88003b1bee2e19f778a3",
+      "bytes": 205886
+    },
+    "6b19fa55-496d-5a88-93d2-39005a99f6af": {
+      "sha256": "71dbb49563de6aaec90d47199ae65ee895f2751d98c5300f504d7371325fd0b8",
+      "bytes": 167469
+    },
+    "a9bfb678-e694-5439-8830-cac6e28b9032": {
+      "sha256": "48280b19a2641179a4dc6e495a7dcc4e94935bbafaa8778a7ada6b5ea1760a46",
+      "bytes": 168823
+    },
+    "7471060e-a93c-581a-ae47-0fcbe7907976": {
+      "sha256": "e1c4c6cb4ba7ed8fe0dd3089252eca8f1ab9177dbd7f7fe9a1a7310d7611bcaa",
+      "bytes": 694418
+    },
+    "4f732ba2-3166-5725-890e-df02ad36e9fc": {
+      "sha256": "892a3a16af8c4332bdc805b511f80ea45f708a0b4a04fe4a4200fa17e674dd89",
+      "bytes": 647908
+    },
+    "2089d89a-9a3a-5e38-b75e-fbe1a2878324": {
+      "sha256": "0c54b299e2f381ccf52a46bacc424814616ea6d38d3429092492a7855e9545e6",
+      "bytes": 546880
+    }
+  },
+  "series": [
+    {
+      "id": "f806a5e0-dbe1-5c58-91d9-e8b4d8d06fb9",
+      "mn": "Pepper & Carrot",
+      "en": "Pepper & Carrot",
+      "description": "Ид шидтэн Пеппер, түүний сониуч муур Кэрротын адал явдал.",
+      "descriptionEn": "Mongolian translation of Pepper & Carrot.",
+      "genres": [
+        "fantasy",
+        "adventure"
+      ],
+      "status": "ongoing",
+      "mature": false,
+      "demo": false,
+      "vipOnly": true,
+      "openLicense": {
+        "authors": "David Revoy; эх орчуулга, хяналтын багийн бүрэн нэрс бүлгийн төгсгөлд бий",
+        "code": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://www.peppercarrot.com/en/"
+      },
+      "coverArtwork": "original-layout",
+      "cover": "/api/media/271cc11e-6498-58ac-af41-fc9aee165061",
+      "chapters": [
+        {
+          "id": "cc519815-a855-56fc-8f60-9a2d8ec34b42",
+          "name": "Нисэх шидийн уусмал",
+          "nameEn": "The Potion of Flight",
+          "number": 1,
+          "publishedAt": 1797942046088,
+          "pages": [
+            {
+              "url": "/api/media/61d7e880-4561-5ab5-abb5-4779db2e1252",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/585f6e10-d335-5612-9e5b-fccc01dcffa5",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/cf226a87-08c9-5afe-a8bf-7f5f93200fdf",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/32fbd3de-67f4-5d9d-84a1-639859903d94",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/13e83e75-15cf-5100-8505-5150613c7f27",
+              "mn": "",
+              "en": ""
+            }
+          ]
+        },
+        {
+          "id": "59d2a1ac-71c6-591c-ae81-7bab6c4a67f9",
+          "name": "Солонгын шидэт ундаа",
+          "nameEn": "Rainbow Potions",
+          "number": 2,
+          "publishedAt": 1798012907184,
+          "openLicense": {
+            "authors": "David Revoy (art and scenario); Amireeti, Alex Gryson (English proofreading); Mongolian translation with AI assistance, MӨР",
+            "code": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/",
+            "source": "https://www.peppercarrot.com/en/webcomic/ep02_Rainbow-potions.html"
+          },
+          "pages": [
+            {
+              "url": "/api/media/2c7be849-da99-597d-a2f2-e7e8e0a64afc",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/58c98ede-8084-5b3c-a297-451ac2726050",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/a033df42-98fa-5743-9a27-400767c43ab9",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/232f3515-c0f1-5205-bdd0-19f34f0705a0",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/021eb0fc-04e9-5a6d-8f18-763c210f7ea1",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/3cb78613-ce33-5ecd-9748-0077c1e50a6e",
+              "mn": "",
+              "en": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d779eec1-fda4-5f22-8292-f85b91b2359b",
+      "mn": "Санта хүүгийн манга",
+      "en": "SunTa-Kun Manga",
+      "description": "Хөгжилтэй япон манга: шаардлагагүй зүйл хүчээр зарах гэсэн наймаачинтай таарах нь.",
+      "descriptionEn": "Mongolian translation of SunTa-Kun Manga.",
+      "genres": [
+        "adventure"
+      ],
+      "status": "ongoing",
+      "mature": false,
+      "demo": false,
+      "vipOnly": true,
+      "openLicense": {
+        "authors": "Shukudani Mare",
+        "code": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://note.com/shukudani/n/n6131207ef4de"
+      },
+      "coverArtwork": "ai-concept",
+      "cover": "/api/media/c463ad4e-4a88-56da-9c7d-b57e7f8a2757",
+      "chapters": [
+        {
+          "id": "d8730427-a9f0-531d-983e-a414b715d005",
+          "name": "Шахаж зардаг наймаачид хэрэггүй!",
+          "nameEn": "No Thank You Hard Sellers!",
+          "number": 1,
+          "publishedAt": 1797942049311,
+          "pages": [
+            {
+              "url": "/api/media/2f7ebaa3-86f0-5cb9-8372-f7b6076ad252",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/2133bc6c-905e-5519-b76e-1e040785c232",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/c7f82f97-50a6-5f20-9d30-3f76b9664710",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/78b8fbba-f990-5e9c-a7ff-e7a6a48c2372",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/0c752fc2-6fe5-5ff1-b18c-eafbcff45ae1",
+              "mn": "",
+              "en": ""
+            }
+          ]
+        },
+        {
+          "id": "6b726191-bb84-4bfa-924b-7d08732bf514",
+          "name": "Алтан зоос уу, мөнгөн зоос уу?",
+          "nameEn": "Gold Coin or Silver Coin",
+          "number": 2,
+          "publishedAt": 1798013032400,
+          "openLicense": {
+            "authors": "Shukudani Mare; script polished by Sugiura Tamaki and Shukudani Mare",
+            "code": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/",
+            "source": "https://note.com/shukudani/n/n99475935d7d6"
+          },
+          "pages": [
+            {
+              "url": "/api/media/7d029d44-d0b6-5551-a2f9-2d2f2c626334",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/190455ce-36ca-5b0f-a0d4-07af53e741f4",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/c9f7aba5-0d97-5d29-bb9d-40d87b5b900c",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/e1fe4b88-6b37-511c-8c55-7b3bffe48779",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/51564651-4bcf-5ffa-b970-9aa5b4314ab0",
+              "mn": "",
+              "en": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8aaaef3e-a1f8-510f-997c-1488e96b12b4",
+      "mn": "Далд гал",
+      "en": "Hidden Fire",
+      "description": "Хүүхдүүд нууцлаг шидтэний араас явж, онцгой хүчний гэрч болно. Бүтэн богино өгүүллэг.",
+      "descriptionEn": "Mongolian translation of Hidden Fire.",
+      "genres": [
+        "fantasy",
+        "adventure"
+      ],
+      "status": "completed",
+      "mature": false,
+      "demo": false,
+      "vipOnly": true,
+      "openLicense": {
+        "authors": "BurnedCoffee (Álvaro Muñoz Ruiz)",
+        "code": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://fodongo.ca/comics/iss8/iss8_c03_01.html"
+      },
+      "coverArtwork": "ai-concept",
+      "cover": "/api/media/18da1620-1052-5d87-910c-1d6f3cbce7fd",
+      "chapters": [
+        {
+          "id": "44889cdd-a8d1-596a-a934-7e7d6020dc13",
+          "name": "Далд гал",
+          "nameEn": "Hidden Fire",
+          "number": 1,
+          "publishedAt": 1797942051390,
+          "pages": [
+            {
+              "url": "/api/media/344af9da-e595-58b3-b723-348b8f66351a",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/b2fb19f9-465f-5af2-8d57-8737da5d0ec7",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/2525155e-5722-5770-b139-7d29a8481bba",
+              "mn": "",
+              "en": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "26428afe-71c4-5358-8bc9-23ade57efe2c",
+      "mn": "Сүнсгүйчүүдэд зориулсан тахианы шөл",
+      "en": "Chicken Soup for the Soulless",
+      "description": "Эргэн тойрондоо үл зохицох нэгэн өвдсөн хүндээ шөл авч өгөх гэж хичээнэ. Бүтэн инээдмийн өгүүллэг.",
+      "descriptionEn": "Mongolian translation of Chicken Soup for the Soulless.",
+      "genres": [
+        "fantasy"
+      ],
+      "status": "completed",
+      "mature": false,
+      "demo": false,
+      "vipOnly": true,
+      "openLicense": {
+        "authors": "Sprak",
+        "code": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://fodongo.ca/comics/iss1/iss1_c01_01.html"
+      },
+      "coverArtwork": "ai-concept",
+      "cover": "/api/media/bbfb5e02-8829-53f4-853c-94164213d917",
+      "chapters": [
+        {
+          "id": "38b7cf84-7c18-5ddf-a528-f95c7994a399",
+          "name": "Сүнсгүйчүүдэд зориулсан тахианы шөл",
+          "nameEn": "Chicken Soup for the Soulless",
+          "number": 1,
+          "publishedAt": 1797942053955,
+          "pages": [
+            {
+              "url": "/api/media/9f87be89-535d-529d-8bb6-18eea7783451",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/815e4de5-a340-5d8d-86a7-14e7f5244535",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/59b1b53e-a6f9-5727-a106-07e286e52949",
+              "mn": "",
+              "en": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "316c3bd1-7362-5395-9652-e01f5fc7af2f",
+      "mn": "Осолдсон хөлгийн тухай",
+      "en": "About a Shipwreck",
+      "description": "Сансрын ослын газрыг шинжилж явсан эрэлч тайлбарлахад хэцүү үзэгдэлтэй учирна. Бүтэн богино өгүүллэг.",
+      "descriptionEn": "Mongolian translation of About a Shipwreck.",
+      "genres": [
+        "scifi",
+        "adventure"
+      ],
+      "status": "completed",
+      "mature": false,
+      "demo": false,
+      "vipOnly": true,
+      "openLicense": {
+        "authors": "Haruka Kanata",
+        "code": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://fodongo.ca/comics/iss8/iss8_c02_01.html"
+      },
+      "coverArtwork": "ai-concept",
+      "cover": "/api/media/eadd803f-f422-592f-9da8-f23e8bfd4b01",
+      "chapters": [
+        {
+          "id": "198ef8f8-ead9-5f30-877d-5396ccce5a40",
+          "name": "Осолдсон хөлгийн тухай",
+          "nameEn": "About a Shipwreck",
+          "number": 1,
+          "publishedAt": 1797942175911,
+          "pages": [
+            {
+              "url": "/api/media/fdd67ee2-f14f-5a6e-ae2d-5e4fcd4adcca",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/86839630-0567-5428-b261-bb623c776131",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/3b3dbe09-62dd-59f6-a62c-95740f8d474e",
+              "mn": "",
+              "en": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8ff0eba9-25e4-5ee9-b77f-4408582d10e7",
+      "mn": "Найзлах",
+      "en": "Friending",
+      "description": "Шинэ найзтай болсон хоёр хүний цахим харилцааны хөгжилтэй түүх. Бүтэн богино өгүүллэг.",
+      "descriptionEn": "Mongolian translation of Friending.",
+      "genres": [
+        "adventure"
+      ],
+      "status": "completed",
+      "mature": false,
+      "demo": false,
+      "vipOnly": true,
+      "openLicense": {
+        "authors": "Owen Twaites",
+        "code": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://fodongo.ca/comics/iss1/iss1_c03_01.html"
+      },
+      "coverArtwork": "ai-concept",
+      "cover": "/api/media/aef11437-2379-5c7b-9283-3574a582b8a0",
+      "chapters": [
+        {
+          "id": "13824e3d-f15e-5dc8-9d19-8793aefb0b12",
+          "name": "Найзлах",
+          "nameEn": "Friending",
+          "number": 1,
+          "publishedAt": 1797942178566,
+          "pages": [
+            {
+              "url": "/api/media/92b7ca24-3b60-534a-a96f-22b274034755",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/9675cfe4-49e9-5040-8f80-e22bf0abcf43",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/bca67b12-b429-5560-950b-ac9366e62811",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/cf355d0d-f82c-5322-8ae9-e3c759e073ab",
+              "mn": "",
+              "en": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f66a3c7e-6330-55b3-8ceb-2295e0485900",
+      "mn": "Сүнс: Эхлэл",
+      "en": "Ghost: Origins",
+      "description": "Сансрын шорон дахь нууцлаг үйл явдал. Дээрэлхэлт, хүчирхийллийн дүрслэлтэй, ахлах насны уншигчдад зориулав.",
+      "descriptionEn": "Mongolian translation of Ghost: Origins.",
+      "genres": [
+        "scifi",
+        "action"
+      ],
+      "status": "ongoing",
+      "mature": false,
+      "demo": false,
+      "vipOnly": true,
+      "openLicense": {
+        "authors": "N Toyohito; Haruka Kanata-гийн About a Shipwreck бүтээлээс сэдэвлэсэн",
+        "code": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://fodongo.ca/comics/iss11/iss11_c03_01.html"
+      },
+      "coverArtwork": "ai-concept",
+      "cover": "/api/media/b0bf5a5f-dfab-5a53-8151-c0f6cd55da4e",
+      "chapters": [
+        {
+          "id": "eb52f6b2-3f60-5b5e-9bb8-447d1d14d110",
+          "name": "Сүнс: Эхлэл",
+          "nameEn": "Ghost: Origins",
+          "number": 1,
+          "publishedAt": 1797942180857,
+          "pages": [
+            {
+              "url": "/api/media/38b11499-89b6-53ee-972f-23ea65179650",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/e3215cb3-f919-5d19-8033-127e2913bca7",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/c35e197d-fe87-5b4f-bae2-b4feb6779e3a",
+              "mn": "",
+              "en": ""
+            }
+          ]
+        },
+        {
+          "id": "1b0fa1ad-4df1-5b6f-b7aa-c9634ea868af",
+          "name": "2-р анги",
+          "nameEn": "Episode 2",
+          "number": 2,
+          "publishedAt": 1798012911302,
+          "openLicense": {
+            "authors": "Haruka Kanata; existing co-project N Toyohito + Haruka Kanata",
+            "code": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/",
+            "source": "https://jectoons.itch.io/fodongo-issue-12"
+          },
+          "pages": [
+            {
+              "url": "/api/media/6976fb01-1246-5919-9aa7-4b09503a8483",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/07faae44-9aab-59dd-a343-4c919a2f2ad5",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/c7c58964-9b9d-5764-b736-fb6bc2d8d857",
+              "mn": "",
+              "en": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "31b1f80a-82c1-5641-8c90-e755fdea41d8",
+      "mn": "Буу барьсан банши",
+      "en": "Bolt Action Banshee",
+      "description": "Нууцлаг зочид тусгаарлагдсан байшингийн дэргэд ирнэ. Аюул, зэвсгийн дүрслэлтэй, ахлах насны уншигчдад зориулав.",
+      "descriptionEn": "Mongolian translation of Bolt Action Banshee.",
+      "genres": [
+        "fantasy",
+        "action"
+      ],
+      "status": "ongoing",
+      "mature": false,
+      "demo": false,
+      "vipOnly": true,
+      "openLicense": {
+        "authors": "Zach Acherman",
+        "code": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://fodongo.ca/comics/iss7/iss7_c03_01.html"
+      },
+      "coverArtwork": "ai-concept",
+      "cover": "/api/media/c5ccc5d0-bd29-5d2d-9fc8-2b25456781fc",
+      "chapters": [
+        {
+          "id": "8d03d166-77ad-5f15-9530-7e346a5b158d",
+          "name": "Буу барьсан банши",
+          "nameEn": "Bolt Action Banshee",
+          "number": 1,
+          "publishedAt": 1797942182957,
+          "pages": [
+            {
+              "url": "/api/media/c14a2a5c-3ecc-5229-bec0-645ed50392df",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/6b19fa55-496d-5a88-93d2-39005a99f6af",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/a9bfb678-e694-5439-8830-cac6e28b9032",
+              "mn": "",
+              "en": ""
+            }
+          ]
+        },
+        {
+          "id": "9eb88d4b-cf30-561c-ae9b-ce28eae6c279",
+          "name": "2-р анги",
+          "nameEn": "Part 2",
+          "number": 2,
+          "publishedAt": 1798013035773,
+          "openLicense": {
+            "authors": "Zach Acherman; Fodongo #8, July 29 2024",
+            "code": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "source": "https://fodongo.ca/comics/iss8/iss8_c01_01.html"
+          },
+          "pages": [
+            {
+              "url": "/api/media/7471060e-a93c-581a-ae47-0fcbe7907976",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/4f732ba2-3166-5725-890e-df02ad36e9fc",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/2089d89a-9a3a-5e38-b75e-fbe1a2878324",
+              "mn": "",
+              "en": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "tokenHash": "78fa35a1a4d007436f056edbfd9ffd11cf2e02e0ad03011b972e6a3a6fe6c6cb",
+  "expires": 1798083306
+}

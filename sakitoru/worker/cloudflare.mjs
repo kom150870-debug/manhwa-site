@@ -1,12 +1,13 @@
 import {membershipApi} from './membership.mjs';
 import {authApi,identity,owner,reply,readJSON} from './auth.mjs';
+import {mirrorRelease} from './mirror-release.mjs';
 import {EDITORIAL_MEDIA,restoreEditorialMedia,editorialTransfer} from './editorial-media.mjs';
 async function content(env){const row=await env.DB.prepare('SELECT value,revision FROM site_content WHERE id=1').first();return row?{...JSON.parse(row.value),revision:row.revision}:{series:[],videos:[],revision:0,empty:true}}
 async function vip(req,env){const r=await membershipApi(new Request(new URL('/api/vip/access',req.url),{headers:req.headers}),env);return r?.ok===true}
 function validContent(d){if(!Array.isArray(d.series)||!Array.isArray(d.videos)||!Number.isInteger(d.revision)||d.series.length>1000)return false;const ids=new Set();for(const s of d.series){if(!s||!/^[-\w]{1,80}$/.test(s.id)||ids.has(s.id)||typeof s.mn!=='string'||!Array.isArray(s.genres)||!Array.isArray(s.chapters))return false;ids.add(s.id);if(s.mature!==undefined&&typeof s.mature!=='boolean'||s.vipOnly!==undefined&&typeof s.vipOnly!=='boolean')return false;if(!safeImage(s.cover))return false;const chapters=new Set();for(const c of s.chapters){if(!c||!/^[-\w]{1,80}$/.test(c.id)||chapters.has(c.id)||!Array.isArray(c.pages))return false;chapters.add(c.id);for(const p of c.pages)if(!p||!safeImage(p.url)||((s.mature||s.vipOnly)&&!p.url.startsWith('/api/media/')))return false}}return true}
 function safeImage(s){return typeof s==='string'&&(/^(art\/[\w.-]+|\/api\/media\/[a-f0-9-]{36})$/.test(s)||/^https:\/\//.test(s))}
 async function contentApi(req,env,u){const path=new URL(req.url).pathname;
- if(path==='/api/content'&&req.method==='GET'){const d=await content(env);if(!owner(u,env)&&!await vip(req,env))d.series=d.series.map(s=>s.mature||s.vipOnly?{...s,chapterCount:s.chapters.length,chapters:[]}:s);return reply(d)}
+ if(path==='/api/content'&&req.method==='GET'){const d=await content(env);if(!owner(u,env)&&!await vip(req,env))d.series=d.series.map(s=>s.mature||s.vipOnly?{...s,chapterCount:s.chapters.length,chapterLicenses:s.vipOnly&&!s.mature?s.chapters.filter(c=>c.openLicense).map(c=>({number:c.number,name:c.name,openLicense:c.openLicense})):[],chapters:[]}:s);return reply(d)}
  if(path==='/api/admin/content'&&req.method==='POST'){
   if(!owner(u,env))return reply({error:'admin_required'},403);let d;try{d=await readJSON(req,900000)}catch{return reply({error:'content_too_large'},413)}if(!validContent(d))return reply({error:'invalid_content'},400);
   const serialized=JSON.stringify({series:d.series,videos:d.videos});const r=await env.DB.prepare('INSERT INTO site_content(id,value,revision) SELECT 1,?,1 WHERE ?=0 ON CONFLICT(id) DO UPDATE SET value=excluded.value,revision=site_content.revision+1 WHERE site_content.revision=? RETURNING revision').bind(serialized,d.revision,d.revision).first();
@@ -36,6 +37,7 @@ export async function handle(req,env){const path=new URL(req.url).pathname;
   if(!env.DB)return reply({error:'storage_unavailable'},503);
   if(!['GET','HEAD','POST'].includes(req.method))return reply({error:'method_not_allowed'},405);
   if(req.method==='POST'&&req.headers.get('origin')!==new URL(req.url).origin)return reply({error:'invalid_origin'},403);
+  if(req.method==='POST'&&path.startsWith('/api/mirror-release/'))return mirrorRelease(req,env,path.slice('/api/mirror-release/'.length));
   if(req.method==='POST'&&path.startsWith('/api/editorial-transfer/')){
    const id=path.slice('/api/editorial-transfer/'.length);
    const result=await editorialTransfer(req,env,id);return result?reply(result,201):reply({error:'not_found'},404);
