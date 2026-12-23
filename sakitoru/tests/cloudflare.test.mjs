@@ -41,3 +41,20 @@ test('private chapter metadata and media stay inaccessible without VIP',async()=
  assert.equal((await handle(new Request('https://mur.test/api/admin/upload',{method:'POST',headers:{origin:'https://mur.test','Content-Type':'image/png'},body:'not-image'}),env)).status,403);
  DB.sql.close();
 });
+test('ordinary VIP titles disclose only count and cover; media requires active VIP',async()=>{
+ const DB=database(),base='https://mur.test',id='11111111-1111-4111-8111-111111111112',url='/api/media/'+id;
+ const env={DB,ADMIN_USER_ID:'owner',MEDIA:{get:async()=>({body:new Uint8Array([255,216,255]),httpMetadata:{contentType:'image/jpeg'}})}};
+ const series=[{id:'vip-title',mn:'VIP Title',genres:['fantasy'],cover:'art/cover-0.svg',mature:false,vipOnly:true,chapters:[{id:'one',name:'Chapter 1',pages:[{url,mn:'private translation'}]}]}];
+ await DB.prepare('INSERT INTO site_content(id,value,revision) VALUES(1,?,1)').bind(JSON.stringify({series,videos:[]})).run();
+ const response=await handle(new Request(base+'/api/content'),env);const published=(await response.json()).series[0];
+ assert.equal(published.chapterCount,1);assert.deepEqual(published.chapters,[]);assert.equal(published.vipOnly,true);
+ assert.equal((await handle(new Request(base+url),env)).status,404);
+ const auth=await handle(new Request(base+'/api/auth/register',{method:'POST',headers:{origin:base,'content-type':'application/json'},body:JSON.stringify({username:'vip_test',password:'long-test-password'})}),env);assert.equal(auth.status,201);const user=await auth.json();const cookie=auth.headers.get('set-cookie').split(';')[0];
+ await DB.prepare('INSERT INTO profiles(user_id,display_name,birth_date,created_at) VALUES(?,?,?,?)').bind(user.userId,'VIP Test','1990-01-01',1).run();
+ await DB.prepare('INSERT INTO vip_memberships(user_id,expires_at,updated_at) VALUES(?,?,?)').bind(user.userId,Math.floor(Date.now()/1000)+3600,1).run();
+ const member=await handle(new Request(base+'/api/content',{headers:{cookie}}),env);assert.equal((await member.json()).series[0].chapters[0].pages[0].mn,'private translation');
+ assert.equal((await handle(new Request(base+url,{headers:{cookie}}),env)).status,200);
+ await DB.prepare('UPDATE vip_memberships SET expires_at=1 WHERE user_id=?').bind(user.userId).run();
+ assert.equal((await handle(new Request(base+url,{headers:{cookie}}),env)).status,404);
+ DB.sql.close();
+});
