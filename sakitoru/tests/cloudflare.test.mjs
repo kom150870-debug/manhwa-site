@@ -72,3 +72,22 @@ test('hashed owner identity grants only designated authenticated account and pre
  assert.equal((await call('/api/admin/users',owner,{id:reader.id,suspended:true})).status,200);
  DB.sql.close();
 });
+test('editorial release migration inserts the four reviewed chapters without replacing existing works',async()=>{
+ const {EDITORIAL_MEDIA}=await import('../worker/editorial-media.mjs');
+ const DB=database(),sql=readFileSync('migrations/0003_mur_free_chapters.sql','utf8');
+ const unrelated={series:[{id:'existing',mn:'Existing',cover:'art/existing.jpg',genres:[],chapters:[]}],videos:[{id:'video'}]};
+ await DB.prepare('INSERT INTO site_content(id,value,revision) VALUES(1,?,7)').bind(JSON.stringify(unrelated)).run();
+ DB.sql.exec(sql);DB.sql.exec(sql);
+ const result=await DB.prepare('SELECT * FROM site_content WHERE id=1').first(),data=JSON.parse(result.value),seed=data.series[1];
+ assert.equal(result.revision,8);assert.deepEqual(data.series[0],unrelated.series[0]);assert.deepEqual(data.videos,unrelated.videos);
+ assert.equal(seed.vipOnly,false);assert.equal(seed.mature,false);assert.deepEqual(seed.chapters.map(c=>c.pages.length),[5,3,3,10]);
+ assert.equal(Object.keys(EDITORIAL_MEDIA).length,22);
+ for(const c of seed.chapters) for(const [i,p] of c.pages.entries()){assert.equal(Boolean(p.trimTop),i>0);assert.ok(EDITORIAL_MEDIA[p.url.split('/').pop()]);}
+ DB.sql.close();
+});
+test('editorial media uses fixed allowlist and verifies bytes before writing R2',async()=>{
+ const {EDITORIAL_MEDIA,restoreEditorialMedia}=await import('../worker/editorial-media.mjs');
+ let writes=0;const env={MEDIA:{put:async()=>{writes++}}};
+ assert.equal(await restoreEditorialMedia(env,'unknown',()=>{throw Error('not allowed')}),null);
+ const id=Object.keys(EDITORIAL_MEDIA)[0];await assert.rejects(restoreEditorialMedia(env,id,async()=>new Response(new Uint8Array([255,216,255]),{headers:{'content-type':'image/jpeg'}})),/mismatch/);assert.equal(writes,0);
+});

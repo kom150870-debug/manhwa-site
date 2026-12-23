@@ -108,7 +108,9 @@ function sizePages(){
   // Use each source image's true aspect ratio, not cropped or forced into a template.
   let widths=[];
   for(const sheet of pages){
-    const img=sheet.querySelector('img'),r=img.naturalWidth&&img.naturalHeight?img.naturalWidth/img.naturalHeight:.66;
+    const img=sheet.querySelector('img'),trim=Number(img.dataset.trimTop)||0,srcW=Number(img.dataset.pageWidth)||img.naturalWidth,srcH=Number(img.dataset.pageHeight)||img.naturalHeight,validTrim=trim>0&&srcW>0&&srcH>trim;
+    const r=validTrim?srcW/(srcH-trim):(img.naturalWidth&&img.naturalHeight?img.naturalWidth/img.naturalHeight:.66);
+    if(validTrim){img.style.height='auto';img.style.marginTop=-(trim/srcW*100)+'%';img.style.objectFit='initial'}
     const w=Math.max(1,Math.floor(Math.min(maxW,maxH*r)*s.zoom));sheet.style.width=w+'px';
     sheet.style.height=Math.floor(w/r)+'px';widths.push(w);
   }

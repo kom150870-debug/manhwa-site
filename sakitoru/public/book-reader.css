@@ -42,3 +42,6 @@
 @keyframes book-leaf-next{from{opacity:.65;transform:rotateY(-62deg);filter:brightness(.8)}to{opacity:1;transform:none;filter:none}}
 @keyframes book-leaf-prev{from{opacity:.65;transform:rotateY(62deg);filter:brightness(.8)}to{opacity:1;transform:none;filter:none}}
 @media(prefers-reduced-motion:reduce){.book-spread .book-sheet{animation:none!important}}
+
+/* Editorial masthead trim: the complete original image is retained; crop only the predetermined top strip in both reading layouts. */
+.reader-image-frame{overflow:hidden;width:100%;background:#f8f3e8}.reader-image-frame img{display:block;width:100%;height:auto!important;margin-top:calc(-1 * var(--trim-offset))!important;max-height:none!important}
