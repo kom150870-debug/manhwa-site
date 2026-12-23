@@ -91,3 +91,22 @@ test('editorial media uses fixed allowlist and verifies bytes before writing R2'
  assert.equal(await restoreEditorialMedia(env,'unknown',()=>{throw Error('not allowed')}),null);
  const id=Object.keys(EDITORIAL_MEDIA)[0];await assert.rejects(restoreEditorialMedia(env,id,async()=>new Response(new Uint8Array([255,216,255]),{headers:{'content-type':'image/jpeg'}})),/mismatch/);assert.equal(writes,0);
 });
+test('editorial origin fallback is exactly an approved public source after R2 import fails',async()=>{
+ const {EDITORIAL_MEDIA}=await import('../worker/editorial-media.mjs');
+ const DB=database(':memory:',{editorial:true});const env={DB,MEDIA:{get:async()=>null,put:async()=>{throw Error('storage unavailable')}}};
+ const series=(await (await handle(new Request('https://mur.test/api/content'),env)).json()).series[0],id=series.cover.split('/').pop();
+ // Make the upstream fail without actually contacting it.
+ const original=globalThis.fetch;try{
+ globalThis.fetch=async()=>new Response('unavailable',{status:503});
+ const r=await handle(new Request('https://mur.test'+series.cover),env);assert.equal(r.status,302);assert.equal(r.headers.get('location'),EDITORIAL_MEDIA[id].source);
+ const unknown=await handle(new Request('https://mur.test/api/media/11111111-1111-4111-8111-111111111111'),env);
+ assert.equal(unknown.status,404);
+ }finally{globalThis.fetch=original;DB.sql.close()}
+});
+test('editorial transfer rejects anonymous and arbitrary IDs without touching R2',async()=>{
+ const DB=database(),env={DB,MEDIA:{head:()=>{throw Error('must not access')}}};
+ for(const path of ['/api/editorial-transfer/unknown','/api/editorial-transfer/11111111-1111-4111-8111-111111111111']){
+ const r=await handle(new Request('https://mur.test'+path,{method:'POST',headers:{origin:'https://mur.test',authorization:'Bearer '+'0'.repeat(64)},body:'not-approved'}),env);
+ assert.equal(r.status,404)
+ }DB.sql.close()
+});

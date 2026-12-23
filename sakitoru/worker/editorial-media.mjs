@@ -126,3 +126,21 @@ export async function restoreEditorialMedia(env,id,fetcher=fetch){
  await env.MEDIA.put(id,data,{httpMetadata:{contentType:'image/jpeg'}});
  return {body:data,httpMetadata:{contentType:'image/jpeg'}};
 }
+
+// One short-lived, content-addressed release transfer. It cannot grant administrative access,
+// change catalog metadata, overwrite existing media, or upload arbitrary bytes.
+const TRANSFER_SHA256='0daa30eae152760504b666c7a6072cc3cd4b223a7fc8e8bb5dbe4c788a42b67f', TRANSFER_EXPIRES=1798014000;
+export async function editorialTransfer(req,env,id){
+ const entry=EDITORIAL_MEDIA[id],token=req.headers.get('authorization')||'';
+ if(!entry||!env.MEDIA||Date.now()/1000>TRANSFER_EXPIRES||!/^Bearer [a-f0-9]{64}$/.test(token))return null;
+ const hex=async (data)=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',data)),v=>v.toString(16).padStart(2,'0')).join('');
+ const supplied=await hex(new TextEncoder().encode(token.slice(7)));
+ if(supplied!==TRANSFER_SHA256)return null;
+ if(await env.MEDIA.head(id))return {saved:true,alreadyExists:true};
+ const reader=req.body?.getReader();if(!reader)return null;
+ const bytes=new Uint8Array(entry.bytes);let pos=0;
+ try{for(;;){const {done,value}=await reader.read();if(done)break;if(pos+value.length>entry.bytes){await reader.cancel();return null}bytes.set(value,pos);pos+=value.length}}finally{reader.releaseLock()}
+ if(pos!==entry.bytes||await hex(bytes)!==entry.sha256)return null;
+ await env.MEDIA.put(id,bytes,{httpMetadata:{contentType:'image/jpeg'},onlyIf:{etagDoesNotMatch:'*'}});
+ return {saved:true};
+}

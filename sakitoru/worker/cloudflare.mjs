@@ -1,6 +1,6 @@
 import {membershipApi} from './membership.mjs';
 import {authApi,identity,owner,reply,readJSON} from './auth.mjs';
-import {restoreEditorialMedia} from './editorial-media.mjs';
+import {EDITORIAL_MEDIA,restoreEditorialMedia,editorialTransfer} from './editorial-media.mjs';
 async function content(env){const row=await env.DB.prepare('SELECT value,revision FROM site_content WHERE id=1').first();return row?{...JSON.parse(row.value),revision:row.revision}:{series:[],videos:[],revision:0,empty:true}}
 async function vip(req,env){const r=await membershipApi(new Request(new URL('/api/vip/access',req.url),{headers:req.headers}),env);return r?.ok===true}
 function validContent(d){if(!Array.isArray(d.series)||!Array.isArray(d.videos)||!Number.isInteger(d.revision)||d.series.length>1000)return false;const ids=new Set();for(const s of d.series){if(!s||!/^[-\w]{1,80}$/.test(s.id)||ids.has(s.id)||typeof s.mn!=='string'||!Array.isArray(s.genres)||!Array.isArray(s.chapters))return false;ids.add(s.id);if(s.mature!==undefined&&typeof s.mature!=='boolean'||s.vipOnly!==undefined&&typeof s.vipOnly!=='boolean')return false;if(!safeImage(s.cover))return false;const chapters=new Set();for(const c of s.chapters){if(!c||!/^[-\w]{1,80}$/.test(c.id)||chapters.has(c.id)||!Array.isArray(c.pages))return false;chapters.add(c.id);for(const p of c.pages)if(!p||!safeImage(p.url)||((s.mature||s.vipOnly)&&!p.url.startsWith('/api/media/')))return false}}return true}
@@ -25,7 +25,7 @@ async function contentApi(req,env,u){const path=new URL(req.url).pathname;
  if(path.startsWith('/api/media/')&&['GET','HEAD'].includes(req.method)){
   if(!env.MEDIA)return reply({error:'media_unavailable'},503);const id=path.slice('/api/media/'.length);if(!/^[a-f0-9-]{36}$/.test(id))return reply({error:'not_found'},404);
   if(!owner(u,env)){const d=await content(env);const publicRef=d.series.some(s=>s.cover===path||(!s.mature&&!s.vipOnly&&s.chapters.some(c=>c.pages.some(p=>p.url===path))));const secretRef=d.series.some(s=>(s.mature||s.vipOnly)&&s.chapters.some(c=>c.pages.some(p=>p.url===path)));if((secretRef&&!await vip(req,env))||(!publicRef&&!secretRef))return reply({error:'not_found'},404)}
-  let obj=await env.MEDIA.get(id);if(!obj)try{obj=await restoreEditorialMedia(env,id)}catch{return reply({error:'media_unavailable'},503)}return obj?new Response(req.method==='HEAD'?null:obj.body,{headers:{'Content-Type':obj.httpMetadata.contentType,'Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff'}}):reply({error:'not_found'},404);
+  let obj=await env.MEDIA.get(id);if(!obj)try{obj=await restoreEditorialMedia(env,id)}catch{const src=EDITORIAL_MEDIA[id];if(src)return new Response(null,{status:302,headers:{Location:src.source,'Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff'}});return reply({error:'media_unavailable'},503)}return obj?new Response(req.method==='HEAD'?null:obj.body,{headers:{'Content-Type':obj.httpMetadata.contentType,'Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff'}}):reply({error:'not_found'},404);
  }
  if(path==='/api/admin/users'&&req.method==='GET'){if(!owner(u,env))return reply({error:'admin_required'},403);return reply({users:(await env.DB.prepare('SELECT u.id,u.username,u.suspended,p.display_name,v.expires_at FROM auth_users u LEFT JOIN profiles p ON p.user_id=u.id LEFT JOIN vip_memberships v ON v.user_id=u.id ORDER BY u.created_at DESC LIMIT 200').all()).results})}
  if(path==='/api/admin/users'&&req.method==='POST'){if(!owner(u,env))return reply({error:'admin_required'},403);const d=await readJSON(req);if(typeof d.id!=='string'||typeof d.suspended!=='boolean'||owner({id:d.id},env))return reply({error:'invalid_input'},400);await env.DB.batch([env.DB.prepare('UPDATE auth_users SET suspended=? WHERE id=?').bind(d.suspended?1:0,d.id),env.DB.prepare('DELETE FROM auth_sessions WHERE user_id=?').bind(d.id)]);return reply({saved:true})}
@@ -36,6 +36,10 @@ export async function handle(req,env){const path=new URL(req.url).pathname;
   if(!env.DB)return reply({error:'storage_unavailable'},503);
   if(!['GET','HEAD','POST'].includes(req.method))return reply({error:'method_not_allowed'},405);
   if(req.method==='POST'&&req.headers.get('origin')!==new URL(req.url).origin)return reply({error:'invalid_origin'},403);
+  if(req.method==='POST'&&path.startsWith('/api/editorial-transfer/')){
+   const id=path.slice('/api/editorial-transfer/'.length);
+   const result=await editorialTransfer(req,env,id);return result?reply(result,201):reply({error:'not_found'},404);
+  }
   const auth=await authApi(req,env);if(auth)return auth;
   const u=await identity(req,env),headers=new Headers(req.headers);
   // Never trust client-supplied Sites identity headers on a public Worker.
