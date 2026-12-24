@@ -22,8 +22,12 @@ test('fixed mirror batch cannot overwrite or publish before every exact asset is
  assert.equal((await handle(new Request(base+'/api/media/'+id),env)).status,404);assert.equal((await handle(new Request(base+'/api/media/'+cover),env)).status,200);
  DB.sql.close();
 });
-test('production Jangar issue 2 includes exactly 12 new free pages, no raw token',()=>{
- assert.equal(config.series.length,1);assert.equal(config.series[0].chapters.length,1);assert.equal(config.series[0].chapters[0].pages.length,12);
- assert.equal(Object.keys(config.assets).length,12);assert.match(config.tokenHash,/^[a-f0-9]{64}$/);assert.equal(config.token,undefined);
- for(const s of config.series){assert.equal(s.vipOnly,false);assert.equal(s.mature,false);assert.equal(config.assets[s.cover.split('/').at(-1)],undefined);for(const c of s.chapters)for(const p of c.pages)assert.ok(config.assets[p.url.split('/').at(-1)]);}
+
+test('production Dec 24 VIP batch includes six complete chapters, 21 exact pages, two new covers',()=>{
+ assert.equal(config.series.length,6);
+ assert.equal(Object.keys(config.assets).length,23);assert.match(config.tokenHash,/^[a-f0-9]{64}$/);assert.equal(config.token,undefined);
+ assert.deepEqual(config.series.map(s=>s.chapters[0].pages.length),[8,5,3,3,1,1]);
+ const ids=new Set();
+ for(const s of config.series){assert.equal(s.vipOnly,true);assert.equal(s.mature,false);assert.equal(s.chapters.length,1);const c=s.chapters[0];assert.ok(c.openLicense.authors&&c.openLicense.source&&c.openLicense.url);assert.ok(s.openLicense);if(c.number===1){assert.ok(config.assets[s.cover.split('/').at(-1)]);ids.add(s.cover.split('/').at(-1))}else assert.equal(config.assets[s.cover.split('/').at(-1)],undefined);for(const p of c.pages){const id=p.url.split('/').at(-1);assert.ok(config.assets[id]);ids.add(id)}}
+ assert.equal(ids.size,23);
 });
