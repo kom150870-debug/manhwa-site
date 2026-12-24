@@ -22,8 +22,8 @@ test('fixed mirror batch cannot overwrite or publish before every exact asset is
  assert.equal((await handle(new Request(base+'/api/media/'+id),env)).status,404);assert.equal((await handle(new Request(base+'/api/media/'+cover),env)).status,200);
  DB.sql.close();
 });
-test('production Secret History issue 5 includes exactly 10 new free pages, no raw token',()=>{
- assert.equal(config.series.length,1);assert.equal(config.series[0].chapters.length,1);assert.equal(config.series[0].chapters[0].pages.length,10);
- assert.equal(Object.keys(config.assets).length,10);assert.match(config.tokenHash,/^[a-f0-9]{64}$/);assert.equal(config.token,undefined);
+test('production Jangar issue 2 includes exactly 12 new free pages, no raw token',()=>{
+ assert.equal(config.series.length,1);assert.equal(config.series[0].chapters.length,1);assert.equal(config.series[0].chapters[0].pages.length,12);
+ assert.equal(Object.keys(config.assets).length,12);assert.match(config.tokenHash,/^[a-f0-9]{64}$/);assert.equal(config.token,undefined);
  for(const s of config.series){assert.equal(s.vipOnly,false);assert.equal(s.mature,false);assert.equal(config.assets[s.cover.split('/').at(-1)],undefined);for(const c of s.chapters)for(const p of c.pages)assert.ok(config.assets[p.url.split('/').at(-1)]);}
 });

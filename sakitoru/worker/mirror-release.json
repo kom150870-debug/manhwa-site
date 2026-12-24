@@ -1,116 +1,135 @@
 {
   "assets": {
-    "045cb257-5ba4-57ce-b14c-b8f933736743": {
-      "sha256": "effd1bf2b504661f458fd47628e3af7895a7dd63a5cc4c867a62d616d5cad36b",
-      "bytes": 361939
+    "f1115c01-6140-5f74-91da-3dcd48403c05": {
+      "sha256": "792a84316fc31d38c48e272866f3d2eb6582b0a02e909fd5a7f511cd01958db1",
+      "bytes": 310399
     },
-    "9cb589de-4984-5812-ab0d-f7af4a007669": {
-      "sha256": "9cbe1745023b270bf1a76b783651d6651365e16b9425026e06ff09a686020ebe",
-      "bytes": 194264
+    "ff44e6ce-3f01-591c-8355-32c925f28456": {
+      "sha256": "4d4ae6531a86c5d24c8e0ffe597d3c3df6b9985e7a30150d3df3a39308580c88",
+      "bytes": 253061
     },
-    "0f4a0481-b4f9-5e30-a4ee-bbfd2047da51": {
-      "sha256": "981e2cd00b3f65ba0ace501840d137ac558d88795e2b8dda08dafdd58076ee62",
-      "bytes": 373690
+    "55dfdc63-76be-5b0a-9a69-520043c87a6b": {
+      "sha256": "fd87ef5e391890ee53ef17bc1eb944b46e73ec87ed6119d322762ac6d85daa00",
+      "bytes": 263366
     },
-    "a5a49951-781f-5956-8219-1686956ff118": {
-      "sha256": "1b9f05980fb0157c13d59214ce8345ab2f410ef8577304b51dd882819700d5fc",
-      "bytes": 351702
+    "81b83b2b-edbe-5851-8ead-3c8fb50feb75": {
+      "sha256": "4687824a4ca88f3dbcd329c3dc2da40a54450cd5455e0358ed3a372f64f276e8",
+      "bytes": 250712
     },
-    "dc6be7d3-b69e-510f-91a9-421fb3905f9e": {
-      "sha256": "611f027e2eda95609a364e79b16648f0ca26172562dbf05d0757a0fa8e5ea4eb",
-      "bytes": 361143
+    "ed6c97c3-28f4-553e-a8fa-86408714096b": {
+      "sha256": "75063f105235ff58b93afe7766e0d09a3b93f4378e7dfcecfa19986858cd27a6",
+      "bytes": 292492
     },
-    "c764e95f-dc43-5e38-9cef-d6804d4456b8": {
-      "sha256": "b0dea0d146376ad5c47b8d166a96bc370868392e6729bb9aed2f0df644f2e7e6",
-      "bytes": 337845
+    "4d42254c-4838-5803-9321-12d34f786941": {
+      "sha256": "5f63748b4bcb7ab63eb4f1c8b3c97b58bf962b1451b3241eebd79b2e0077ac59",
+      "bytes": 280854
     },
-    "92ca3fd2-e52e-537e-b75f-c280fcd36eed": {
-      "sha256": "3b3189bb751f92cf6090ac160672f46411661494b6cbb9a9a03d6b8cdf5a01f2",
-      "bytes": 377370
+    "4aa74d85-7e6f-5426-82a7-db2304494b62": {
+      "sha256": "fc2bf118ccc6a583b47caba000261b33357ad3117d19dc520b8f3eb66b156f23",
+      "bytes": 289801
     },
-    "14c515fc-7c44-5eec-936f-1cc0c23d3f71": {
-      "sha256": "a8bf6239b7a9dd3ef97e72f251959c2e3c26792c86bc1b0899696e1a7b1ef77b",
-      "bytes": 306409
+    "1781f54f-61a6-5d21-8137-4b9c3d5da0ef": {
+      "sha256": "870caefbf6aa0f856f1b8d18ab2fc101883d7ab2b4997f95d62ae6afa1690920",
+      "bytes": 314144
     },
-    "37978dfe-30f8-558b-bbaf-ac43e298ec6c": {
-      "sha256": "91927f6e168e754d951f8d594d9d74aacb4f1bf45c5df0448eb29c959c6458d8",
-      "bytes": 297786
+    "001abe07-8502-5128-adde-38bd55ac53e9": {
+      "sha256": "7341fe7d993c40331cba0ace621d3998337bc53fd8d999e1e09fbc5cba2b7cd8",
+      "bytes": 307845
     },
-    "3497e88e-68b2-5195-bf84-0e2d238574dc": {
-      "sha256": "3f99e6b7558eb2474755ffdb9c1737533af718a7790268f5e01885f2492d9fae",
-      "bytes": 144001
+    "3779ef1b-4b24-5db6-9e25-8af047bbcb7b": {
+      "sha256": "d65bc1783d05d458db6813cf2a8fb430dd7290899e9670782d4049cd68a97a5f",
+      "bytes": 313295
+    },
+    "55327473-d384-522e-a907-2e739729d5de": {
+      "sha256": "2ad1e3f19a9330a1f9e0b64aef7e6c1d32ad2c29eb0ab495f3ab758c387f0c80",
+      "bytes": 241145
+    },
+    "01256f87-1b50-5e85-98d9-52f13190a8ab": {
+      "sha256": "169ae5f1cd7ab7314bfc4459a992f95359a8731fc822d266ca99b2ae0b26cb04",
+      "bytes": 393127
     }
   },
   "series": [
     {
-      "id": "5db63bcb-26f4-44f9-acd6-79a87fde9c3e",
-      "mn": "Монголын нууц товчоо",
-      "en": "The Secret History of the Mongols",
-      "description": "Монголын нууц товчооны үйл явдлыг эхийн дарааллаар өгүүлсэн МӨР-ийн монгол хэл дээрх манхва. Зураг бүрийн өгүүлэмжээс өвийн үгсийг утгатай нь уншаарай.",
-      "descriptionEn": "An illustrated Mongolian-language adaptation of The Secret History of the Mongols.",
+      "id": "11a65ca7-4fce-5ac3-b5c4-43c100152730",
+      "mn": "Жангар: Бумбын орны баатар",
+      "en": "Jangar: Hero of Bumba",
+      "description": "Ойрад монголын уламжлалт Жангар баатарлаг туулийн үйл явдлыг өөрийн зураг, монгол найруулгаар бүтээсэн манхва. Түүхэн баримт бус туулийн өгүүлэмж. Эхийн уламжлал: «Жангар» (1963 оны хэвлэмэл эхийн оршил). Монгол Манхвагийн эх бүтээл.",
+      "descriptionEn": "Original illustrated adaptation of the traditional Oirat-Mongol heroic epic, not historical fact.",
       "genres": [
+        "fantasy",
         "adventure"
       ],
       "status": "ongoing",
-      "mature": false,
       "demo": false,
+      "mature": false,
       "vipOnly": false,
-      "cover": "/api/media/1114e891-f633-5b53-8ab0-a0a03d4767b6",
+      "cover": "/api/media/98e7f6c1-4949-59cf-8a9c-44e732cd9bf2",
       "chapters": [
         {
-          "id": "519fb228-a2c7-4aa8-8b89-000000000005",
-          "name": "Өэлүнгийн хагацал",
+          "id": "bce2d167-9a14-533f-8eda-ebc4dcbdb9c7",
+          "name": "Бумбын орон",
           "nameEn": "",
-          "number": 5,
-          "publishedAt": 1798084881484,
+          "number": 2,
+          "publishedAt": 1798094974177,
           "pages": [
             {
-              "url": "/api/media/045cb257-5ba4-57ce-b14c-b8f933736743",
+              "url": "/api/media/f1115c01-6140-5f74-91da-3dcd48403c05",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/9cb589de-4984-5812-ab0d-f7af4a007669",
+              "url": "/api/media/ff44e6ce-3f01-591c-8355-32c925f28456",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/0f4a0481-b4f9-5e30-a4ee-bbfd2047da51",
+              "url": "/api/media/55dfdc63-76be-5b0a-9a69-520043c87a6b",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/a5a49951-781f-5956-8219-1686956ff118",
+              "url": "/api/media/81b83b2b-edbe-5851-8ead-3c8fb50feb75",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/dc6be7d3-b69e-510f-91a9-421fb3905f9e",
+              "url": "/api/media/ed6c97c3-28f4-553e-a8fa-86408714096b",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/c764e95f-dc43-5e38-9cef-d6804d4456b8",
+              "url": "/api/media/4d42254c-4838-5803-9321-12d34f786941",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/92ca3fd2-e52e-537e-b75f-c280fcd36eed",
+              "url": "/api/media/4aa74d85-7e6f-5426-82a7-db2304494b62",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/14c515fc-7c44-5eec-936f-1cc0c23d3f71",
+              "url": "/api/media/1781f54f-61a6-5d21-8137-4b9c3d5da0ef",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/37978dfe-30f8-558b-bbaf-ac43e298ec6c",
+              "url": "/api/media/001abe07-8502-5128-adde-38bd55ac53e9",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/3497e88e-68b2-5195-bf84-0e2d238574dc",
+              "url": "/api/media/3779ef1b-4b24-5db6-9e25-8af047bbcb7b",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/55327473-d384-522e-a907-2e739729d5de",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/01256f87-1b50-5e85-98d9-52f13190a8ab",
               "mn": "",
               "en": ""
             }
@@ -119,6 +138,6 @@
       ]
     }
   ],
-  "tokenHash": "ef5edee33f2e66f440742241c03a450a707809d16c2f4b9f8984347b90dbaddc",
-  "expires": 1798106481
+  "tokenHash": "a0bdc5a76c47b82b4c54df8118cf6c25084d1ae9b69d00fd03cc2af0ba6e2124",
+  "expires": 1798116574
 }
