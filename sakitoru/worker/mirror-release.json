@@ -1,322 +1,351 @@
 {
   "assets": {
-    "83db094d-53d2-5866-a292-8a638fdb9e38": {
-      "sha256": "2889182a0f6ea541f0aa0429a5b5ed4f8f1ba928f95b9046da7ec7ce70dc49be",
-      "bytes": 346361
+    "1c3cf9a0-b619-54f1-8dcc-c8953d1adccc": {
+      "sha256": "e3cb600c6d2e5d1b7494ed3b7993deccee0d75f6b5f7b7712db3260d4ff94c81",
+      "bytes": 691061
     },
-    "91ad4f30-adf7-5e06-a969-580d04b26048": {
-      "sha256": "c2a859d82d85d0a345e19e65077e2cb3c8c0e810d7e11aaad24c442d6078cdff",
-      "bytes": 291076
+    "998e99c2-be0c-574c-9456-00ca82ae315d": {
+      "sha256": "a1e7414f64df6a16ed3018e1f12e872a191910283f69c8a0abb022eebfb792b2",
+      "bytes": 575295
     },
-    "8110ffdf-7808-51e7-a828-3079b34a7f09": {
-      "sha256": "7e8e4116c8089ed88636124db969cf0db5cd8b7bed1f27ce45f1edabcc05e160",
-      "bytes": 322646
+    "c5ee8c6d-7693-536d-92de-e8993982a56e": {
+      "sha256": "40eb3a50b27370d4b515e4530403783b97c777daf8e10c9a263f55a71f9a23ee",
+      "bytes": 738863
     },
-    "e77f7bee-07b7-5049-b6aa-a48c10de439a": {
-      "sha256": "dbe6c2522b31120302bb5d9784f7f3e7409bf5d79c11ebcc73c573bd6766ae06",
-      "bytes": 312437
+    "aae07946-8900-575c-90bd-f6fffa3bb71f": {
+      "sha256": "541c5b7f4653118b01ea563da7dd8a35b047690ca539575633345787292f2b60",
+      "bytes": 398043
     },
-    "de1a4204-8a23-5ec8-99a5-a67c1e1d7cd6": {
-      "sha256": "d1f0d69c1817c3998c3428fe0282e1d07b2b1604a346bb31bdf1bb363dac5007",
-      "bytes": 303245
+    "98d996d3-5093-5f55-8469-3938c2c47caf": {
+      "sha256": "1e800327ec11031f6f9ff8a924ff2c4c3dfeff6c7122f24872a61099ec7eab10",
+      "bytes": 806343
     },
-    "e07900da-80bd-5178-9f38-d27fc8559cdb": {
-      "sha256": "60b2886e9218a0d9744c625ad270dafe14c71ab21a01e5169d3690c7dee1ae5b",
-      "bytes": 290893
+    "8a4afdd7-08cc-505e-952a-e29b9dbdae9b": {
+      "sha256": "5579ae3df9f5a880c56bbada5342451d4aa8dc62b17a279abd45506d9a10671a",
+      "bytes": 1148302
     },
-    "56aee71b-2a80-5fb9-9d98-c34ac0828020": {
-      "sha256": "6f9151dcba4e06d91f8c2b36d57000cc18735b522eac6213c66ac30c005d92ec",
-      "bytes": 320078
+    "4e146211-f652-5130-a657-d4c49cf69c1f": {
+      "sha256": "b7c7e24af9e82729f613c4a3444efdebca6118d600f20ba8e625bed5d4372008",
+      "bytes": 829622
     },
-    "3a806ca9-0659-549d-96bd-7d9b7c3179f1": {
-      "sha256": "1fab369fd1f930228a0e7461bde17903a4aa49575d5d865e64d49594a563f55e",
-      "bytes": 298664
+    "4d69e105-de53-5202-9bd1-a478f76f3995": {
+      "sha256": "b419a53109520e7cbc748ee29f1b27fbfae58e42b9eab51401ac0b908e3290dc",
+      "bytes": 635749
     },
-    "324cf7d6-9b44-5f0d-a150-e024bae24959": {
-      "sha256": "94ccdf365739561d2601977fc99c9dc2a2ac1d12d3e0e91b8b810b88882a6a73",
-      "bytes": 334625
+    "03ca2e15-8253-5f6b-9b7f-a2332e3b86bd": {
+      "sha256": "ef240447eef3baf3452b53e81aac788b8abc5c5d881b43ade18c1f61f30ee6c7",
+      "bytes": 846970
     },
-    "5f6ab161-d929-5fba-a23d-2d56e62b8602": {
-      "sha256": "d34a04ac6ad33cacece9133d51c89e861c7fa963624f91c7ef379bcb728e83f2",
-      "bytes": 350015
+    "d938b732-594e-50ad-b19a-825c2f6bf1d9": {
+      "sha256": "07a732af48cf3d1f4752179484c5a58a077ea204140248d38d2d43ec5520e36d",
+      "bytes": 904214
     },
-    "b67b1c78-f6b1-5939-a266-30ee6bb8fb68": {
-      "sha256": "1bca4402d67a1c3c8bedfb001b70a840b84e14c5887bf275d0c0f0320c9b1781",
-      "bytes": 516544
+    "92d3f6d5-8add-5b44-a6ce-4cf608094904": {
+      "sha256": "d9fdafc28fb740ef38278fd7ff68ed60928cb28d28991aa569f72caf719d439c",
+      "bytes": 814330
     },
-    "ab24c118-d523-5f30-9b2b-9a2da6dd7339": {
-      "sha256": "af50a7e44ab7f214e02e49d629b3203b3ce31feb455a4f344a7ee37c66df6503",
-      "bytes": 403043
+    "ff5c1747-41df-5ac3-ac13-a0f07cd75285": {
+      "sha256": "de4ced3d839338168bd4949b4696701013881e7dde59a5ff93e280f8f3e6aab8",
+      "bytes": 722244
     },
-    "ff85c406-16fe-52e1-9e1b-0f18c1fb5cdf": {
-      "sha256": "04b5ee9c92f77072976dbf3e828caabcd6431297556b0c678251c106709356ff",
-      "bytes": 437131
+    "b4076b95-5457-5893-acc5-bea51ef6146b": {
+      "sha256": "c82e13462c1e29e23cea4376b2f8ebb973fbf0dcb147bd8f835a605dd3ec867f",
+      "bytes": 654716
     },
-    "1712aae0-e395-57c2-bc33-81d5eb25250a": {
-      "sha256": "55561bcf31716a9022f75e40819a8837625fd1071f4333d6b685f3e498375337",
-      "bytes": 433923
+    "6cbb484f-1da8-59ba-b40e-7a39bb1c5666": {
+      "sha256": "82e6e00b381a38f2603600e518dbfb96881a559a4d0fed73953b013b61a58b25",
+      "bytes": 806627
     },
-    "6ffd7634-c3c6-5e1e-900d-3159a6a204e9": {
-      "sha256": "c9a511a9aa885b1bb9acd6dfaa3b60e80b9458f2195129afe7f10617b04e3230",
-      "bytes": 355550
+    "fbd3bc79-f46e-5a9e-a1a4-7d47b29761f4": {
+      "sha256": "53e0f76807b1424fdb754ae8dc97d186132b87c274157cb8988f93a9b082048b",
+      "bytes": 605992
     },
-    "b57fff6e-7d88-5b14-9382-e33ad8fc4704": {
-      "sha256": "0f6b01229b5adb10a997b55cebe0b1111775d3675c6a64d76290c7e3e78b100c",
-      "bytes": 344796
-    },
-    "422861db-15cb-5d7f-8444-1acd28c93c9f": {
-      "sha256": "6dfcc9bac17757c158a680180b83e2ed98214d5f8d2c9d84e806bc3aacc4ccce",
-      "bytes": 438512
-    },
-    "844c827f-9a2b-59f9-9328-f08a375acabf": {
-      "sha256": "0fe6d7a38216a49c05d4af4e98f8cb99aa4465165d6d8aef5d61521901db56c9",
-      "bytes": 470596
-    },
-    "944d08e1-a38d-500b-af47-7bbe82210e98": {
-      "sha256": "f24298aad168d1b0a8dc14075d465bf9099a6e1ff85e5afcd17380f7d79ff9c9",
-      "bytes": 404384
-    },
-    "ad56759c-a8a2-5bd3-bd17-137b6cc19258": {
-      "sha256": "7f9c453c4b49f0f0500b6c69609c4aceadf98bad4ff8e3c7f1959f8c60881791",
-      "bytes": 365143
-    },
-    "7d6af128-62f9-577e-9a66-dd44c3b9e643": {
-      "sha256": "a41cf4e0c069344087822d0a4546d20bab3be3d108548ce80ad99d5efc08100a",
-      "bytes": 339395
-    },
-    "5a38e5a8-1dcc-5fb0-8c51-f7a62755b51f": {
-      "sha256": "44d5af9a3f7b795045a794a9c65883b0dffaf6f95f8148978ea8b5306a7c0abc",
-      "bytes": 395129
-    },
-    "7a2c1020-0e93-5641-89c9-7e1f261da65a": {
-      "sha256": "70203f842f370e90436f0fe3f40f85ca3307889db545ff3954ffa98507bec27f",
-      "bytes": 427848
-    },
-    "19836298-1115-5208-b0a8-4382d814c65e": {
-      "sha256": "85270b2e4637e67d2cf36d429b4f4e8d38340c649bb44c6ee091d847bbb4e21b",
-      "bytes": 397830
-    },
-    "da9e768d-f794-5b7b-91b9-fc84a6de5fe5": {
-      "sha256": "5ac15ea171210153de8e31bd299690a30b810b83405f7bd39cbb311f615b5d2d",
-      "bytes": 350386
-    },
-    "2542e65b-d614-541c-8aa2-4e72385e6130": {
-      "sha256": "79eeebb313f677744fbf1718604fb5051cd39eb1f8d0187ccd7990be0c93e3ff",
-      "bytes": 481766
-    },
-    "27734e9b-a480-5a3c-8215-9f036fd85869": {
-      "sha256": "f3b3bc33490b286cda036875ef2c8045abd3b05a43efbd38ecfc8e015c589095",
-      "bytes": 478581
-    },
-    "ce735d60-11ef-53f2-9186-2ac375a19087": {
-      "sha256": "248c915ead018b23c844b058075e5cfea4e602e5953f20e1b1157f394e170c31",
-      "bytes": 459254
-    },
-    "df0f8d70-6970-5431-a165-3e265e8b2d92": {
-      "sha256": "b1cf364b332cfd2fbdd7ce60a9682659fa2d9039797c677ff060f10d1a9b841b",
-      "bytes": 468607
+    "c794afd8-6e82-5109-99e7-c11e3a270e8e": {
+      "sha256": "91a95bd4730d90ab007576b9ab86ebdc8825dcc3c6e0fb26f7ca53453a89b073",
+      "bytes": 738286
     }
   },
   "series": [
     {
-      "id": "5db63bcb-26f4-44f9-acd6-79a87fde9c3e",
-      "mn": "Монголын нууц товчоо",
-      "en": "The Secret History of the Mongols",
-      "description": "Монголын нууц товчооны үйл явдлыг эхийн дарааллаар өгүүлсэн МӨР-ийн монгол хэл дээрх манхва. Зураг бүрийн өгүүлэмжээс өвийн үгсийг утгатай нь уншаарай.",
-      "descriptionEn": "An illustrated Mongolian-language adaptation of The Secret History of the Mongols.",
-      "genres": [
-        "adventure"
-      ],
-      "status": "ongoing",
-      "mature": false,
-      "demo": false,
-      "vipOnly": false,
-      "cover": "/api/media/1114e891-f633-5b53-8ab0-a0a03d4767b6",
-      "chapters": [
-        {
-          "id": "519fb228-a2c7-4aa8-8b89-000000000007",
-          "name": "Нутагт үлдсэн нь",
-          "nameEn": "",
-          "number": 7,
-          "publishedAt": 1798257518304,
-          "pages": [
-            {
-              "url": "/api/media/83db094d-53d2-5866-a292-8a638fdb9e38",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/91ad4f30-adf7-5e06-a969-580d04b26048",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/8110ffdf-7808-51e7-a828-3079b34a7f09",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/e77f7bee-07b7-5049-b6aa-a48c10de439a",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/de1a4204-8a23-5ec8-99a5-a67c1e1d7cd6",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/e07900da-80bd-5178-9f38-d27fc8559cdb",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/56aee71b-2a80-5fb9-9d98-c34ac0828020",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/3a806ca9-0659-549d-96bd-7d9b7c3179f1",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/324cf7d6-9b44-5f0d-a150-e024bae24959",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/5f6ab161-d929-5fba-a23d-2d56e62b8602",
-              "mn": "",
-              "en": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "11a65ca7-4fce-5ac3-b5c4-43c100152730",
-      "mn": "Жангар: Бумбын орны баатар",
-      "en": "Jangar: Hero of Bumba",
-      "description": "Ойрад монголын уламжлалт Жангар баатарлаг туулийн үйл явдлыг өөрийн зураг, монгол найруулгаар бүтээсэн манхва. Түүхэн баримт бус туулийн өгүүлэмж. Эхийн уламжлал: «Жангар» (1963 оны хэвлэмэл эхийн оршил). Монгол Манхвагийн эх бүтээл.",
-      "descriptionEn": "Original illustrated adaptation of the traditional Oirat-Mongol heroic epic, not historical fact.",
+      "id": "f806a5e0-dbe1-5c58-91d9-e8b4d8d06fb9",
+      "mn": "Pepper & Carrot",
+      "en": "Pepper & Carrot",
+      "description": "Ид шидтэн Пеппер, түүний сониуч муур Кэрротын адал явдал.",
+      "descriptionEn": "Mongolian translation of Pepper & Carrot.",
       "genres": [
         "fantasy",
         "adventure"
       ],
       "status": "ongoing",
-      "demo": false,
       "mature": false,
-      "vipOnly": false,
-      "cover": "/api/media/98e7f6c1-4949-59cf-8a9c-44e732cd9bf2",
+      "demo": false,
+      "vipOnly": true,
+      "openLicense": {
+        "authors": "David Revoy; эх орчуулга, хяналтын багийн бүрэн нэрс бүлгийн төгсгөлд бий",
+        "code": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://www.peppercarrot.com/en/"
+      },
+      "coverArtwork": "original-layout",
+      "cover": "/api/media/271cc11e-6498-58ac-af41-fc9aee165061",
       "chapters": [
         {
-          "id": "6fb1f894-d494-5564-b35d-9ad8813edfce",
-          "name": "Бумбын хатан",
-          "nameEn": "",
-          "number": 4,
-          "publishedAt": 1798257518363,
+          "id": "342a5932-0d65-5271-bc35-d126b7dd61dc",
+          "name": "Баярын тусгай анги",
+          "nameEn": "Special holiday episode",
+          "number": 5,
+          "publishedAt": 1798272074816,
           "pages": [
             {
-              "url": "/api/media/b67b1c78-f6b1-5939-a266-30ee6bb8fb68",
+              "url": "/api/media/1c3cf9a0-b619-54f1-8dcc-c8953d1adccc",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/ab24c118-d523-5f30-9b2b-9a2da6dd7339",
+              "url": "/api/media/998e99c2-be0c-574c-9456-00ca82ae315d",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/ff85c406-16fe-52e1-9e1b-0f18c1fb5cdf",
+              "url": "/api/media/c5ee8c6d-7693-536d-92de-e8993982a56e",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/1712aae0-e395-57c2-bc33-81d5eb25250a",
+              "url": "/api/media/aae07946-8900-575c-90bd-f6fffa3bb71f",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/6ffd7634-c3c6-5e1e-900d-3159a6a204e9",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/b57fff6e-7d88-5b14-9382-e33ad8fc4704",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/422861db-15cb-5d7f-8444-1acd28c93c9f",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/844c827f-9a2b-59f9-9328-f08a375acabf",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/944d08e1-a38d-500b-af47-7bbe82210e98",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/ad56759c-a8a2-5bd3-bd17-137b6cc19258",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/7d6af128-62f9-577e-9a66-dd44c3b9e643",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/5a38e5a8-1dcc-5fb0-8c51-f7a62755b51f",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/7a2c1020-0e93-5641-89c9-7e1f261da65a",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/19836298-1115-5208-b0a8-4382d814c65e",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/da9e768d-f794-5b7b-91b9-fc84a6de5fe5",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/2542e65b-d614-541c-8aa2-4e72385e6130",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/27734e9b-a480-5a3c-8215-9f036fd85869",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/ce735d60-11ef-53f2-9186-2ac375a19087",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/df0f8d70-6970-5431-a165-3e265e8b2d92",
+              "url": "/api/media/98d996d3-5093-5f55-8469-3938c2c47caf",
               "mn": "",
               "en": ""
             }
-          ]
+          ],
+          "openLicense": {
+            "authors": "David Revoy (art and scenario); Alex Gryson, Amireeti, Jihoon Kim (English proofreading); Hereva created by David Revoy, lead Craig Maloney; writers Craig Maloney, Nicolas Artance, Scribblemaniac, Valvin; correctors Alex Gryson, CGand, Hali, Marno van der Maas, Moini, Willem Sonke. Mongolian translation/typesetting with AI assistance.",
+            "code": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/",
+            "source": "https://www.peppercarrot.com/en/webcomic/ep05_Special-holiday-episode.html"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d779eec1-fda4-5f22-8292-f85b91b2359b",
+      "mn": "Санта хүүгийн манга",
+      "en": "SunTa-Kun Manga",
+      "description": "Хөгжилтэй япон манга: шаардлагагүй зүйл хүчээр зарах гэсэн наймаачинтай таарах нь.",
+      "descriptionEn": "Mongolian translation of SunTa-Kun Manga.",
+      "genres": [
+        "adventure"
+      ],
+      "status": "ongoing",
+      "mature": false,
+      "demo": false,
+      "vipOnly": true,
+      "openLicense": {
+        "authors": "Shukudani Mare",
+        "code": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://note.com/shukudani/n/n6131207ef4de"
+      },
+      "coverArtwork": "ai-concept",
+      "cover": "/api/media/c463ad4e-4a88-56da-9c7d-b57e7f8a2757",
+      "chapters": [
+        {
+          "id": "4017207a-588c-5097-831e-1cf40521d5d6",
+          "name": "Хөрөөт Жулигийн цуст хэрэг",
+          "nameEn": "Chain Saw Julie’s Bloody Crime Story",
+          "number": 5,
+          "publishedAt": 1798272074825,
+          "pages": [
+            {
+              "url": "/api/media/8a4afdd7-08cc-505e-952a-e29b9dbdae9b",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/4e146211-f652-5130-a657-d4c49cf69c1f",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/4d69e105-de53-5202-9bd1-a478f76f3995",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/03ca2e15-8253-5f6b-9b7f-a2332e3b86bd",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/d938b732-594e-50ad-b19a-825c2f6bf1d9",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/92d3f6d5-8add-5b44-a6ce-4cf608094904",
+              "mn": "",
+              "en": ""
+            }
+          ],
+          "openLicense": {
+            "authors": "Shukudani Mare (夙谷稀), author and artist; Mongolian translation/typesetting with AI assistance.",
+            "code": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/",
+            "source": "https://note.com/shukudani/n/n082f13dbd37b"
+          }
+        }
+      ]
+    },
+    {
+      "id": "31b1f80a-82c1-5641-8c90-e755fdea41d8",
+      "mn": "Буу барьсан банши",
+      "en": "Bolt Action Banshee",
+      "description": "Нууцлаг зочид тусгаарлагдсан байшингийн дэргэд ирнэ. Аюул, зэвсгийн дүрслэлтэй, ахлах насны уншигчдад зориулав.",
+      "descriptionEn": "Mongolian translation of Bolt Action Banshee.",
+      "genres": [
+        "fantasy",
+        "action"
+      ],
+      "status": "ongoing",
+      "mature": false,
+      "demo": false,
+      "vipOnly": true,
+      "openLicense": {
+        "authors": "Zach Acherman",
+        "code": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://fodongo.ca/comics/iss7/iss7_c03_01.html"
+      },
+      "coverArtwork": "ai-concept",
+      "cover": "/api/media/c5ccc5d0-bd29-5d2d-9fc8-2b25456781fc",
+      "chapters": [
+        {
+          "id": "177be2e0-0e58-504a-a0b4-a4f09249e18c",
+          "name": "5-р анги (Төгсгөл)",
+          "nameEn": "Part 5 (Finale)",
+          "number": 5,
+          "publishedAt": 1798272074830,
+          "pages": [
+            {
+              "url": "/api/media/ff5c1747-41df-5ac3-ac13-a0f07cd75285",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/b4076b95-5457-5893-acc5-bea51ef6146b",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/6cbb484f-1da8-59ba-b40e-7a39bb1c5666",
+              "mn": "",
+              "en": ""
+            }
+          ],
+          "openLicense": {
+            "authors": "Zach Acherman, Fodongo #11 November 2024; Mongolian translation/typesetting with AI assistance.",
+            "code": "CC BY-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "source": "https://fodongo.ca/comics/iss11/iss11_c01_01.html"
+          }
+        }
+      ]
+    },
+    {
+      "mn": "Хэрэггүй баатар Сүпэрфлю",
+      "en": "The Unnecessary Adventures of Superfluous",
+      "description": "Амар тайван тосгонд амьдардаг саятан өөрийгөө супер баатар болгохоор шийднэ. Gee-ийн өнгөт хошин комикс. Эх бүтээл 42 үндсэн анги болон завсрын нэмэлтүүдтэй. Орчуулга CC BY-SA 2.0 France, эх зураг хэвээр.",
+      "descriptionEn": "A humorous colour comic by Gee, published by Ptilouk.net Éditions, 42 main episodes plus in-story interludes. AI-assisted Mongolian translation; original artwork.",
+      "genres": [
+        "comedy",
+        "adventure"
+      ],
+      "status": "ongoing",
+      "mature": false,
+      "demo": false,
+      "vipOnly": true,
+      "coverArtwork": "original-layout",
+      "id": "dc19a22a-2525-5135-a5dd-e12c4757fca8",
+      "cover": "/api/media/82486404-0179-5ad1-a392-c417d22c3f51",
+      "openLicense": {
+        "authors": "Simon “Gee” Giraudot; Ptilouk.net Éditions https://editions.ptilouk.net/superfluous/; Mongolian translation/typesetting with AI assistance.",
+        "code": "CC BY-SA 2.0 France",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
+        "source": "https://grisebouille.net/en/s01e01/"
+      },
+      "chapters": [
+        {
+          "id": "11c028ee-babc-508d-91a2-66c9b9987342",
+          "name": "Гол хэсэг",
+          "nameEn": "The Key Piece",
+          "number": 3,
+          "publishedAt": 1798272074830,
+          "pages": [
+            {
+              "url": "/api/media/fbd3bc79-f46e-5a9e-a1a4-7d47b29761f4",
+              "mn": "",
+              "en": ""
+            }
+          ],
+          "openLicense": {
+            "authors": "Simon ‘Gee’ Giraudot; Ptilouk.net Éditions https://editions.ptilouk.net/superfluous/; Mongolian translation/typesetting with AI assistance.",
+            "code": "CC BY-SA 2.0 France",
+            "url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
+            "source": "https://grisebouille.net/en/s01e03/"
+          }
+        }
+      ]
+    },
+    {
+      "mn": "Сайхан сэтгэлт чоно Вүфл",
+      "en": "Wuffle the Big Nice Wolf",
+      "description": "Сайхан сэтгэлтэй чоно Вүфл болон найзуудын өдөр тутмын хөгжилтэй адал явдал. Piti Yindee-ийн өнгөт вебкомик, 2012–2017 оны долоо хоногийн бүтээлүүд. Эх зураг CC0.",
+      "descriptionEn": "Piti Yindee’s colour weekly comic (2012–2017), original public archive, CC0 1.0. AI-assisted Mongolian translation.",
+      "genres": [
+        "comedy",
+        "adventure"
+      ],
+      "status": "ongoing",
+      "mature": false,
+      "demo": false,
+      "vipOnly": true,
+      "coverArtwork": "original-layout",
+      "id": "32c08863-39b6-5bfb-b32a-5dba3cd5f5f9",
+      "cover": "/api/media/21aefc3b-71e9-5610-b033-042d8e7c4f9f",
+      "openLicense": {
+        "authors": "Piti Yindee (creator); preserve original per-page credit; Mongolian translation/typesetting with AI assistance. First published 14 Feb 2012: https://wufflecomics.tumblr.com/post/17586701078/wuffles-valentines-day-comic-special-thanks/",
+        "code": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://www.patreon.com/pitiyindee/posts/wuffle-big-nice-73370123"
+      },
+      "chapters": [
+        {
+          "id": "78ef731f-b144-5556-bb7d-aebb1f40a0aa",
+          "name": "Өнхөрдөг зараа",
+          "nameEn": "Rolling Hedgehog",
+          "number": 3,
+          "publishedAt": 1798272074831,
+          "pages": [
+            {
+              "url": "/api/media/c794afd8-6e82-5109-99e7-c11e3a270e8e",
+              "mn": "",
+              "en": ""
+            }
+          ],
+          "openLicense": {
+            "authors": "Piti Yindee (creator, character art/color); story Guts, Piti Yindee, Leonard Kirke; backgrounds Mik; script/proofreading Leonard Kirke. Mongolian translation/typesetting with AI assistance. Creator's public archive https://www.patreon.com/pitiyindee/posts/wuffle-big-nice-73370123.",
+            "code": "CC0 1.0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "source": "https://wufflecomics.tumblr.com/post/18851133485/poor-puipui-he-fall-asleep/"
+          }
         }
       ]
     }
   ],
-  "tokenHash": "21cba720ab3e89107359d1b604d359819abaab1f73f7cd7759639137638a5d64",
-  "expires": 1798261118
+  "tokenHash": "30ab76d56c7b9cb8eddaf2dc27c84666f82098f4f5a50645c49674d88e945fd6",
+  "expires": 1798275674
 }
