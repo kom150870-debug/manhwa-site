@@ -1,118 +1,15 @@
 {
   "assets": {
-    "a3babc73-527e-5940-8713-1c7bca0bd904": {
-      "bytes": 737883,
-      "sha256": "f09c951a35fee1e3c45f2a1b460cb09cb6b4d1fcd06fbd0c882e9012410cbdf5"
+    "5579922e-0c64-5077-8612-30511539b984": {
+      "bytes": 700675,
+      "sha256": "e361250b03c352e456063e6abbc0c4f9d4ce4269d29952442dc3aac5e4fa3301"
     },
-    "d0f6dc34-98a7-5a4b-9e70-ac1dcd5b8200": {
-      "bytes": 963705,
-      "sha256": "e79187d2364b9d86f1ad46344e3a5609de4792ee38068e6ca3bdb9e6ab7a38e2"
-    },
-    "1f117967-3c09-5ced-80b8-47700ea30b04": {
-      "bytes": 1154369,
-      "sha256": "a6cabb2f7f5b0f6258c31b4c76fc5787992acf6a524307a35f4ed9cf9d2fad42"
-    },
-    "a4d6e79f-d232-560c-a04b-6731ba3f0016": {
-      "bytes": 1062499,
-      "sha256": "ff68710b978cb31c601464d4789c2edd16a07d517200f8c193b776149d7de310"
-    },
-    "947c9b6a-8c69-5176-be57-c0dc9b0ecccd": {
-      "bytes": 1365647,
-      "sha256": "a0bc1da319fe1cc9ee779d13c8f13f600ac98b3761601e9db07dbfba24d47679"
-    },
-    "ce41c003-38d4-548c-bfc0-c8806206ca8d": {
-      "bytes": 1041035,
-      "sha256": "fab0179cd937e067cef8e1ba3a90e24058fced227063b6208c3a56ddbf31d25d"
-    },
-    "db83bcad-658b-5fc3-b538-7a661688509b": {
-      "bytes": 874367,
-      "sha256": "928b129f0c9d75606d6bb1a76274d47b1b095045628f4d2a487ee7c0eadd1ef0"
-    },
-    "3761bb1d-133c-586b-9997-f276e952987e": {
-      "bytes": 639093,
-      "sha256": "f5f399c0dc75573e8ba2483026c6562e4db9ea0edc82aecfcd0ad2767465cefe"
-    },
-    "6bf85af8-edf9-526a-a3bb-53c74010dac7": {
-      "bytes": 222661,
-      "sha256": "9f9b3ddab211690782a0a86c4000ff3ad09af6b6d147030e8f87960439624ae5"
+    "f469ffee-9ea8-586d-9dd6-2765224477f7": {
+      "bytes": 215952,
+      "sha256": "14e5d8162bf53beac449eefedfef9fcab30aed35b22d2c9880d80c8bbabc2b99"
     }
   },
   "series": [
-    {
-      "id": "f806a5e0-dbe1-5c58-91d9-e8b4d8d06fb9",
-      "mn": "Pepper & Carrot",
-      "en": "Pepper & Carrot",
-      "description": "Ид шидтэн Пеппер, түүний сониуч муур Кэрротын адал явдал.",
-      "descriptionEn": "Mongolian translation of Pepper & Carrot.",
-      "genres": [
-        "fantasy",
-        "adventure"
-      ],
-      "status": "ongoing",
-      "mature": false,
-      "demo": false,
-      "vipOnly": true,
-      "openLicense": {
-        "authors": "David Revoy; эх орчуулга, хяналтын багийн бүрэн нэрс бүлгийн төгсгөлд бий",
-        "code": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "source": "https://www.peppercarrot.com/en/"
-      },
-      "coverArtwork": "original-layout",
-      "cover": "/api/media/271cc11e-6498-58ac-af41-fc9aee165061",
-      "chapters": [
-        {
-          "id": "8b46f6f6-faf8-5616-97b8-d66b593e526d",
-          "name": "Пепперийн төрсөн өдөр",
-          "nameEn": "Pepper’s Birthday Party",
-          "number": 8,
-          "publishedAt": 1798531591199,
-          "pages": [
-            {
-              "url": "/api/media/a3babc73-527e-5940-8713-1c7bca0bd904",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/d0f6dc34-98a7-5a4b-9e70-ac1dcd5b8200",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/1f117967-3c09-5ced-80b8-47700ea30b04",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/a4d6e79f-d232-560c-a04b-6731ba3f0016",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/947c9b6a-8c69-5176-be57-c0dc9b0ecccd",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/ce41c003-38d4-548c-bfc0-c8806206ca8d",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/db83bcad-658b-5fc3-b538-7a661688509b",
-              "mn": "",
-              "en": ""
-            }
-          ],
-          "openLicense": {
-            "authors": "David Revoy (art and scenario); Alex Gryson (English translation); Hereva creation David Revoy; lead Craig Maloney; writers Craig Maloney, Nicolas Artance, Scribblemaniac, Valvin; correctors Alex Gryson, CGand, Hali, Marno van der Maas, Moini, Willem Sonke. Mongolian translation/typesetting with AI assistance.",
-            "code": "CC BY 4.0",
-            "url": "https://creativecommons.org/licenses/by/4.0/",
-            "source": "https://www.peppercarrot.com/en/webcomic/ep08_Pepper-s-Birthday-Party.html"
-          }
-        }
-      ]
-    },
     {
       "mn": "Хэрэггүй баатар Сүпэрфлю",
       "en": "The Unnecessary Adventures of Superfluous",
@@ -137,23 +34,23 @@
       },
       "chapters": [
         {
-          "id": "5a6a05b1-4579-573e-910a-fcd4a344dd06",
-          "name": "Хайрт индиго минь",
-          "nameEn": "Indigo Mon Amour",
-          "number": 6,
-          "publishedAt": 1798531591208,
+          "id": "890e4d65-bbe8-516d-8ddf-4efdd5f372a8",
+          "name": "Илүүц баатар ийн төрөв",
+          "nameEn": "And There Was Superfluous",
+          "number": 7,
+          "publishedAt": 1798617477222,
           "pages": [
             {
-              "url": "/api/media/3761bb1d-133c-586b-9997-f276e952987e",
+              "url": "/api/media/5579922e-0c64-5077-8612-30511539b984",
               "mn": "",
               "en": ""
             }
           ],
           "openLicense": {
-            "authors": "Simon ‘Gee’ Giraudot; Ptilouk.net Éditions https://editions.ptilouk.net/superfluous/; Mongolian translation/typesetting with AI assistance.",
+            "authors": "Simon ‘Gee’ Giraudot; Ptilouk.net Éditions https://editions.ptilouk.net/superfluous/; Mongolian translation/typesetting by Homboo with AI assistance, QA by Gomboo.",
             "code": "CC BY-SA 2.0 France",
             "url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
-            "source": "https://grisebouille.net/en/s01e06/"
+            "source": "https://grisebouille.net/en/s01e07/"
           }
         }
       ]
@@ -182,28 +79,28 @@
       },
       "chapters": [
         {
-          "id": "6124bd43-f9e9-5a70-a31b-832bf3d73d8d",
-          "name": "Вүфл ба самар",
-          "nameEn": "Wuffle and the Nuts",
-          "number": 6,
-          "publishedAt": 1798531591223,
+          "id": "c1d00ac5-8ea4-5a28-9ebf-4b763aca7022",
+          "name": "Пүйпүй ба эвлүүлдэг шоо",
+          "nameEn": "Puipui vs the Puzzle Cube",
+          "number": 7,
+          "publishedAt": 1798617477241,
           "pages": [
             {
-              "url": "/api/media/6bf85af8-edf9-526a-a3bb-53c74010dac7",
+              "url": "/api/media/f469ffee-9ea8-586d-9dd6-2765224477f7",
               "mn": "",
               "en": ""
             }
           ],
           "openLicense": {
-            "authors": "Guts, Piti Yindee, Leonard Kirke (story); Piti Yindee (character art/color), Mik (backgrounds), Leonard Kirke (script/proofreading). Creator public archive https://www.patreon.com/pitiyindee/posts/wuffle-big-nice-73370123. Mongolian title; original wordless artwork unchanged.",
+            "authors": "Guts, Piti Yindee, Leonard Kirke (story); Piti Yindee (character art/color), Mik (backgrounds), Leonard Kirke (script/proofreading). Creator public archive https://www.patreon.com/pitiyindee/posts/wuffle-big-nice-73370123. Mongolian title; original wordless art unchanged.",
             "code": "CC0 1.0",
             "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "source": "https://wufflecomics.tumblr.com/post/20013215739/wuffle-really-has-a-problem-with-foods-thats-why/"
+            "source": "https://wufflecomics.tumblr.com/post/20413767399/its-puipui-time/"
           }
         }
       ]
     }
   ],
-  "tokenHash": "84c335c8d90d7ecd52cc4c175839d009ff9fe6f3defefe7eba82172f44cf1c82",
-  "expires": 1798574791
+  "tokenHash": "736c29922ba593771dcd6024fb72354c8d43d1944cc2e8968dbe4d090b42b6d9",
+  "expires": 1798631877
 }
