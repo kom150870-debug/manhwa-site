@@ -23,11 +23,12 @@ test('fixed mirror batch cannot overwrite or publish before every exact asset is
  DB.sql.close();
 });
 
-test('production Dec 30 VIP batch includes two reviewed consecutive chapters',()=>{
- assert.equal(config.series.length,2);assert.equal(Object.keys(config.assets).length,2);
+
+test('production Dec 31 free batch includes two reviewed consecutive chapters',()=>{
+ assert.equal(config.series.length,2);assert.equal(Object.keys(config.assets).length,26);
  assert.match(config.tokenHash,/^[a-f0-9]{64}$/);assert.equal(config.token,undefined);
- assert.deepEqual(config.series.map(s=>s.chapters[0].pages.length),[1,1]);
- assert.deepEqual(config.series.map(s=>s.chapters[0].number),[7,7]);
- const ids=new Set();for(const s of config.series){assert.equal(s.vipOnly,true);assert.equal(s.mature,false);assert.equal(s.chapters.length,1);assert.equal(config.assets[s.cover.split('/').at(-1)],undefined);assert.ok(s.chapters[0].openLicense?.source);for(const p of s.chapters[0].pages){const id=p.url.split('/').at(-1);assert.ok(config.assets[id]);ids.add(id)}}
- assert.equal(ids.size,2);
+ assert.deepEqual(config.series.map(s=>s.chapters[0].pages.length),[10,16]);
+ assert.deepEqual(config.series.map(s=>s.chapters[0].number),[11,8]);
+ const ids=new Set();for(const s of config.series){assert.equal(s.vipOnly,false);assert.equal(s.mature,false);assert.equal(s.chapters.length,1);assert.equal(config.assets[s.cover.split('/').at(-1)],undefined);for(const p of s.chapters[0].pages){const id=p.url.split('/').at(-1);assert.ok(config.assets[id]);ids.add(id)}}
+ assert.equal(ids.size,26);
 });

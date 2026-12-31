@@ -1,106 +1,295 @@
 {
   "assets": {
-    "5579922e-0c64-5077-8612-30511539b984": {
-      "bytes": 700675,
-      "sha256": "e361250b03c352e456063e6abbc0c4f9d4ce4269d29952442dc3aac5e4fa3301"
+    "49ce82a2-0933-567d-9681-803d39cd06c5": {
+      "bytes": 351432,
+      "sha256": "645ebd7e3b136948a10ea5faa031d64353aeba8129398c2b24e9be8e5279e6c7"
     },
-    "f469ffee-9ea8-586d-9dd6-2765224477f7": {
-      "bytes": 215952,
-      "sha256": "14e5d8162bf53beac449eefedfef9fcab30aed35b22d2c9880d80c8bbabc2b99"
+    "03362701-8f24-5403-8ceb-c870837924ef": {
+      "bytes": 378712,
+      "sha256": "7f5f76c026edcf6e8f266eecba5b36394d0c9f4542a1b39b22ed1600e0437592"
+    },
+    "a14e0061-67a3-56c3-95dc-57d34bd90fdc": {
+      "bytes": 334080,
+      "sha256": "592ae9f97e0a4f51732dba1e2491913b2829a59b434486181fdaf32ca741abb8"
+    },
+    "86f125f8-6829-5e2a-9459-b7e87b9d5f65": {
+      "bytes": 355453,
+      "sha256": "06d88e43e8c2ef602de2869a4df09d850e2c45533a2faef7cf1e455317d585a7"
+    },
+    "1f0bcf4f-b604-598c-8829-e5105661e88f": {
+      "bytes": 346758,
+      "sha256": "efd2538e512b5639a1674188ee31a6aa8c63514de7f671b6225df96f596f6b18"
+    },
+    "210d7ff4-2a1a-5a5f-b453-6eed84dd1a33": {
+      "bytes": 384147,
+      "sha256": "3fb70340ef370c7a6cbc73a1f494bd5265f98bab6659d07da45941f6b303a3de"
+    },
+    "7cfa4809-acf5-5af2-a3db-8c505cf56d9f": {
+      "bytes": 336259,
+      "sha256": "090594363f283811d00496e75da9ca3df3562d59e2ecc44d8afd1188d71e01dd"
+    },
+    "a47429b3-f5c2-56aa-ae72-5f300ad54689": {
+      "bytes": 352281,
+      "sha256": "6926fca570226ccdec2427225f515ed28da86e966abc33e1d9e22faaaf371bab"
+    },
+    "2f778062-b07f-5396-b50b-26d9567f9971": {
+      "bytes": 346809,
+      "sha256": "ed0aca24ee0030941932ba71a96abae0bdc78a94f9c0529f886dd8105efeab5d"
+    },
+    "102a8890-4ae5-50c2-8674-1f126149a2c4": {
+      "bytes": 609674,
+      "sha256": "b3b94a8b47c19cdf587c1e866c42d5da9b1cf884a8f8f19e7bf7647ec234f341"
+    },
+    "893e5af0-65cd-5c16-933c-7153b5fc397b": {
+      "bytes": 265846,
+      "sha256": "20af6baf29908798b42761ed51cfd81e015a07c704da7424aec6f4d1072e698a"
+    },
+    "38ecdeb1-66fc-57d9-9f84-f07a10ad5360": {
+      "bytes": 231431,
+      "sha256": "ce74027d69ec719af08ef53b496688a5540c9e0f30cb6faf4be3147f0ae5bc7f"
+    },
+    "a295a968-16b2-510a-8b75-d243c11947de": {
+      "bytes": 244369,
+      "sha256": "c3449b314a942c9f5e97543e3081632934f2c75bbe4d98a1975746e4976ec2a7"
+    },
+    "e86fa42f-eb06-593e-9e34-7785a10b442a": {
+      "bytes": 251738,
+      "sha256": "035716074720126da8cc2d6ca19a706a6ff3763096eb2fcac4eeda417bb74c24"
+    },
+    "14f7b17f-d6e3-51a9-882e-9810c0a6ed82": {
+      "bytes": 225797,
+      "sha256": "9339841e1d4594c7699dd9bec5d4b63a9a8da7f4a2ae01544840a0a1d4314631"
+    },
+    "ddfdd815-1a57-5e93-b98b-1fea7246ddf1": {
+      "bytes": 254081,
+      "sha256": "249c1242fd2a03e9beb0bcba664919d037f7d4b2f3a445856437920ecf2e419a"
+    },
+    "23b9a97c-e522-569c-bba5-273da8d8b1c9": {
+      "bytes": 252675,
+      "sha256": "6da5aa19b298612d377413df27a3f2dac0c7733a82e266b6ff45c05105fd6d9c"
+    },
+    "820a15df-070a-5734-89a0-afc416462cd3": {
+      "bytes": 232280,
+      "sha256": "06288f572b1dfb5ae5a81a2bbb7f23eb952bcae0589620e04ea6fd8a5f8c4cb0"
+    },
+    "e1439175-9634-57dc-b736-0fad702ae8b8": {
+      "bytes": 248442,
+      "sha256": "03d2bfd1c2e235557fa37bceae854cc2358aa6434bcc1a96ea4666c5b4e83147"
+    },
+    "3099f3f0-a99b-516e-a31e-f26cfeaa92bf": {
+      "bytes": 225658,
+      "sha256": "a80479cfa1a29f8ff9e3ccfa482d5b3dce8525bb4fbdf0900292714e5982f906"
+    },
+    "4a1ad482-096a-565e-ab5d-f0339b838a5a": {
+      "bytes": 231232,
+      "sha256": "f95b9477f791fb5793512bf1a4d86d19a8e4d878d0cbba750e0807c1297bda2c"
+    },
+    "8473d562-7fdd-5d73-b9c6-09fe2a01d4cd": {
+      "bytes": 260465,
+      "sha256": "d55547fdad76c8f127899b6d3ac57d4e9c76b24303c210706c63fad14c4de3c7"
+    },
+    "30c82872-6b58-5b91-919e-211d24853fb9": {
+      "bytes": 252649,
+      "sha256": "bb377c02a59b3478eae3b7583ec281134c3f0c7360482b14fcddadc7f93a466c"
+    },
+    "3f669002-0589-583b-8bd7-ae95e03f937c": {
+      "bytes": 230141,
+      "sha256": "e87f086a646d0502c3cc311b229e69344fd7c7706ec4525ad5ab482f5b591ad4"
+    },
+    "cecbdb34-e688-5f8b-9749-51cc2703b107": {
+      "bytes": 237053,
+      "sha256": "894c4220774c7f685b4944981e17c6a36545f014bf89207f4d8c4c1a187d1f30"
+    },
+    "c799c07a-2c26-5c89-945a-6a380b6c03cf": {
+      "bytes": 250429,
+      "sha256": "c05632e6f114ae2ca1c5fd863114f6cc2f54792a82c14e043d737de4ee899b07"
     }
   },
   "series": [
     {
-      "mn": "Хэрэггүй баатар Сүпэрфлю",
-      "en": "The Unnecessary Adventures of Superfluous",
-      "description": "Амар тайван тосгонд амьдардаг саятан өөрийгөө супер баатар болгохоор шийднэ. Gee-ийн өнгөт хошин комикс. Эх бүтээл 42 үндсэн анги болон завсрын нэмэлтүүдтэй. Орчуулга CC BY-SA 2.0 France, эх зураг хэвээр.",
-      "descriptionEn": "A humorous colour comic by Gee, published by Ptilouk.net Éditions, 42 main episodes plus in-story interludes. AI-assisted Mongolian translation; original artwork.",
+      "id": "5db63bcb-26f4-44f9-acd6-79a87fde9c3e",
+      "mn": "Монголын нууц товчоо",
+      "en": "The Secret History of the Mongols",
+      "description": "Монголын нууц товчооны үйл явдлыг эхийн дарааллаар өгүүлсэн МӨР-ийн монгол хэл дээрх манхва. Зураг бүрийн өгүүлэмжээс өвийн үгсийг утгатай нь уншаарай.",
+      "descriptionEn": "An illustrated Mongolian-language adaptation of The Secret History of the Mongols.",
       "genres": [
-        "comedy",
         "adventure"
       ],
       "status": "ongoing",
       "mature": false,
       "demo": false,
-      "vipOnly": true,
-      "coverArtwork": "original-layout",
-      "id": "dc19a22a-2525-5135-a5dd-e12c4757fca8",
-      "cover": "/api/media/82486404-0179-5ad1-a392-c417d22c3f51",
-      "openLicense": {
-        "authors": "Simon “Gee” Giraudot; Ptilouk.net Éditions https://editions.ptilouk.net/superfluous/; Mongolian translation/typesetting with AI assistance.",
-        "code": "CC BY-SA 2.0 France",
-        "url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
-        "source": "https://grisebouille.net/en/s01e01/"
-      },
+      "vipOnly": false,
+      "cover": "/api/media/1114e891-f633-5b53-8ab0-a0a03d4767b6",
       "chapters": [
         {
-          "id": "890e4d65-bbe8-516d-8ddf-4efdd5f372a8",
-          "name": "Илүүц баатар ийн төрөв",
-          "nameEn": "And There Was Superfluous",
-          "number": 7,
-          "publishedAt": 1798617477222,
+          "id": "519fb228-a2c7-4aa8-8b89-000000000011",
+          "name": "Бөртэтэй уулзсан нь",
+          "nameEn": "",
+          "number": 11,
+          "publishedAt": 1798689923633,
           "pages": [
             {
-              "url": "/api/media/5579922e-0c64-5077-8612-30511539b984",
+              "url": "/api/media/49ce82a2-0933-567d-9681-803d39cd06c5",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/03362701-8f24-5403-8ceb-c870837924ef",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/a14e0061-67a3-56c3-95dc-57d34bd90fdc",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/86f125f8-6829-5e2a-9459-b7e87b9d5f65",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/1f0bcf4f-b604-598c-8829-e5105661e88f",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/210d7ff4-2a1a-5a5f-b453-6eed84dd1a33",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/7cfa4809-acf5-5af2-a3db-8c505cf56d9f",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/a47429b3-f5c2-56aa-ae72-5f300ad54689",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/2f778062-b07f-5396-b50b-26d9567f9971",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/102a8890-4ae5-50c2-8674-1f126149a2c4",
               "mn": "",
               "en": ""
             }
-          ],
-          "openLicense": {
-            "authors": "Simon ‘Gee’ Giraudot; Ptilouk.net Éditions https://editions.ptilouk.net/superfluous/; Mongolian translation/typesetting by Homboo with AI assistance, QA by Gomboo.",
-            "code": "CC BY-SA 2.0 France",
-            "url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
-            "source": "https://grisebouille.net/en/s01e07/"
-          }
+          ]
         }
       ]
     },
     {
-      "mn": "Сайхан сэтгэлт чоно Вүфл",
-      "en": "Wuffle the Big Nice Wolf",
-      "description": "Сайхан сэтгэлтэй чоно Вүфл болон найзуудын өдөр тутмын хөгжилтэй адал явдал. Piti Yindee-ийн өнгөт вебкомик, 2012–2017 оны долоо хоногийн бүтээлүүд. Эх зураг CC0.",
-      "descriptionEn": "Piti Yindee’s colour weekly comic (2012–2017), original public archive, CC0 1.0. AI-assisted Mongolian translation.",
+      "id": "11a65ca7-4fce-5ac3-b5c4-43c100152730",
+      "mn": "Жангар: Бумбын орны баатар",
+      "en": "Jangar: Hero of Bumba",
+      "description": "Ойрад монголын уламжлалт Жангар баатарлаг туулийн үйл явдлыг өөрийн зураг, монгол найруулгаар бүтээсэн манхва. Түүхэн баримт бус туулийн өгүүлэмж. Эхийн уламжлал: «Жангар» (1963 оны хэвлэмэл эхийн оршил). Монгол Манхвагийн эх бүтээл.",
+      "descriptionEn": "Original illustrated adaptation of the traditional Oirat-Mongol heroic epic, not historical fact.",
       "genres": [
-        "comedy",
+        "fantasy",
         "adventure"
       ],
       "status": "ongoing",
-      "mature": false,
       "demo": false,
-      "vipOnly": true,
-      "coverArtwork": "original-layout",
-      "id": "32c08863-39b6-5bfb-b32a-5dba3cd5f5f9",
-      "cover": "/api/media/21aefc3b-71e9-5610-b033-042d8e7c4f9f",
-      "openLicense": {
-        "authors": "Piti Yindee (creator); preserve original per-page credit; Mongolian translation/typesetting with AI assistance. First published 14 Feb 2012: https://wufflecomics.tumblr.com/post/17586701078/wuffles-valentines-day-comic-special-thanks/",
-        "code": "CC0 1.0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "source": "https://www.patreon.com/pitiyindee/posts/wuffle-big-nice-73370123"
-      },
+      "mature": false,
+      "vipOnly": false,
+      "cover": "/api/media/98e7f6c1-4949-59cf-8a9c-44e732cd9bf2",
       "chapters": [
         {
-          "id": "c1d00ac5-8ea4-5a28-9ebf-4b763aca7022",
-          "name": "Пүйпүй ба эвлүүлдэг шоо",
-          "nameEn": "Puipui vs the Puzzle Cube",
-          "number": 7,
-          "publishedAt": 1798617477241,
+          "id": "3c31893a-c897-55b5-9960-7376bfaddf95",
+          "name": "Зөрсөн зөвлөгөө",
+          "nameEn": "",
+          "number": 8,
+          "publishedAt": 1798689923721,
           "pages": [
             {
-              "url": "/api/media/f469ffee-9ea8-586d-9dd6-2765224477f7",
+              "url": "/api/media/893e5af0-65cd-5c16-933c-7153b5fc397b",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/38ecdeb1-66fc-57d9-9f84-f07a10ad5360",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/a295a968-16b2-510a-8b75-d243c11947de",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/e86fa42f-eb06-593e-9e34-7785a10b442a",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/14f7b17f-d6e3-51a9-882e-9810c0a6ed82",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/ddfdd815-1a57-5e93-b98b-1fea7246ddf1",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/23b9a97c-e522-569c-bba5-273da8d8b1c9",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/820a15df-070a-5734-89a0-afc416462cd3",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/e1439175-9634-57dc-b736-0fad702ae8b8",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/3099f3f0-a99b-516e-a31e-f26cfeaa92bf",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/4a1ad482-096a-565e-ab5d-f0339b838a5a",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/8473d562-7fdd-5d73-b9c6-09fe2a01d4cd",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/30c82872-6b58-5b91-919e-211d24853fb9",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/3f669002-0589-583b-8bd7-ae95e03f937c",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/cecbdb34-e688-5f8b-9749-51cc2703b107",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/c799c07a-2c26-5c89-945a-6a380b6c03cf",
               "mn": "",
               "en": ""
             }
-          ],
-          "openLicense": {
-            "authors": "Guts, Piti Yindee, Leonard Kirke (story); Piti Yindee (character art/color), Mik (backgrounds), Leonard Kirke (script/proofreading). Creator public archive https://www.patreon.com/pitiyindee/posts/wuffle-big-nice-73370123. Mongolian title; original wordless art unchanged.",
-            "code": "CC0 1.0",
-            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "source": "https://wufflecomics.tumblr.com/post/20413767399/its-puipui-time/"
-          }
+          ]
         }
       ]
     }
   ],
-  "tokenHash": "736c29922ba593771dcd6024fb72354c8d43d1944cc2e8968dbe4d090b42b6d9",
-  "expires": 1798631877
+  "tokenHash": "743788ef18c438c5b87b34dacd4a33812d9d8666d793e0426d598e9c928ded39",
+  "expires": 1798704323
 }
