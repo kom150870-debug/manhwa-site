@@ -1,106 +1,124 @@
 {
   "assets": {
-    "4c3e4529-0378-573b-818a-1b5edc64901b": {
-      "bytes": 730668,
-      "sha256": "f07f2b5a87d1e3552cf449d56ffb67aa96297c66707d95b4955965a3d80d6bdf"
+    "1c36288c-51b3-515a-9f43-43b1fc695a10": {
+      "bytes": 367200,
+      "sha256": "06bbe09e38005f03da8bf13def2797e24b85d869e82d1f4e0ef861ee8594e936"
     },
-    "ebcbc6ce-e81f-5779-9730-6971da7eb05a": {
-      "bytes": 242958,
-      "sha256": "5539d14bb4734a62b0ff19091067efd4fa3faeaae7121070ce3fa38221c588cf"
+    "775b74be-f727-5321-92fc-277796d3e692": {
+      "bytes": 330381,
+      "sha256": "d1723c81614dcf5e0dab1f799644109162e26fdd7565dcc9740ee365e95c2d90"
+    },
+    "7ed523b6-c618-54be-9461-286ad4948547": {
+      "bytes": 333771,
+      "sha256": "c9446adc4e14ca3be5652a23db89397b3038306e1baeabca4b072fa8abab6249"
+    },
+    "a5401c1d-c99e-5eea-8791-5079d40a20af": {
+      "bytes": 345517,
+      "sha256": "ba33a9a514ff9e1668e026ca6dd0a82069ac39417397fb81742ef4e9b8c3537c"
+    },
+    "c72c8e4c-f153-55e6-b5ed-9cff40770d2f": {
+      "bytes": 326491,
+      "sha256": "a808ad50939907b28c14a21fe94baf6a6e58584124526037146647b1f89c1745"
+    },
+    "d453026e-bff0-56cf-a3a2-fe248db3e190": {
+      "bytes": 301675,
+      "sha256": "22579856d8dfc6c27636726412cf69f125fcf677a9b23997f7e6502822623e34"
+    },
+    "ca9c312b-e32d-5619-93a1-139aac793cbf": {
+      "bytes": 351206,
+      "sha256": "bcd7f2b3f00528e9a177bec053a260674175f6233d422c7f7ba8417f6b5a063d"
+    },
+    "13067e80-4205-57c8-a059-eaf2426b9e2a": {
+      "bytes": 299196,
+      "sha256": "8cfcc4e1ec0676ecf283c2836dc1fcac8051a1004356c5f123f036944ce191ae"
+    },
+    "5c40671c-ea12-5566-869e-afb130cffccd": {
+      "bytes": 381359,
+      "sha256": "1dfd134cbc784f1a2d25e7c5b87b2c4b4dbd25f85ec81d941a965078ec18058a"
+    },
+    "ef628f43-284c-5511-a3e6-0cb584a23fde": {
+      "bytes": 71117,
+      "sha256": "c53433d187576c96ddd2833141076f76b7b2e775e8e946f54c0fcd19483dd356"
     }
   },
   "series": [
     {
-      "mn": "Хэрэггүй баатар Сүпэрфлю",
-      "en": "The Unnecessary Adventures of Superfluous",
-      "description": "Амар тайван тосгонд амьдардаг саятан өөрийгөө супер баатар болгохоор шийднэ. Gee-ийн өнгөт хошин комикс. Эх бүтээл 42 үндсэн анги болон завсрын нэмэлтүүдтэй. Орчуулга CC BY-SA 2.0 France, эх зураг хэвээр.",
-      "descriptionEn": "A humorous colour comic by Gee, published by Ptilouk.net Éditions, 42 main episodes plus in-story interludes. AI-assisted Mongolian translation; original artwork.",
+      "id": "5db63bcb-26f4-44f9-acd6-79a87fde9c3e",
+      "mn": "Монголын нууц товчоо",
+      "en": "The Secret History of the Mongols",
+      "description": "Монголын нууц товчооны үйл явдлыг эхийн дарааллаар өгүүлсэн МӨР-ийн монгол хэл дээрх манхва. Зураг бүрийн өгүүлэмжээс өвийн үгсийг утгатай нь уншаарай.",
+      "descriptionEn": "An illustrated Mongolian-language adaptation of The Secret History of the Mongols.",
       "genres": [
-        "comedy",
         "adventure"
       ],
       "status": "ongoing",
       "mature": false,
       "demo": false,
-      "vipOnly": true,
-      "coverArtwork": "original-layout",
-      "id": "dc19a22a-2525-5135-a5dd-e12c4757fca8",
-      "cover": "/api/media/82486404-0179-5ad1-a392-c417d22c3f51",
-      "openLicense": {
-        "authors": "Simon “Gee” Giraudot; Ptilouk.net Éditions https://editions.ptilouk.net/superfluous/; Mongolian translation/typesetting with AI assistance.",
-        "code": "CC BY-SA 2.0 France",
-        "url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
-        "source": "https://grisebouille.net/en/s01e01/"
-      },
+      "vipOnly": false,
+      "cover": "/api/media/1114e891-f633-5b53-8ab0-a0a03d4767b6",
       "chapters": [
         {
-          "id": "62dac4f0-65e8-5d4e-8b3e-58cf562f4273",
-          "number": 9,
-          "name": "Алфред",
-          "nameEn": "Alfred",
-          "publishedAt": 1798790368785,
+          "id": "519fb228-a2c7-4aa8-8b89-000000000013",
+          "name": "Андын хариу",
+          "nameEn": "An Oath-Brother’s Answer",
+          "number": 13,
+          "publishedAt": 1798822734745,
           "pages": [
             {
-              "url": "/api/media/4c3e4529-0378-573b-818a-1b5edc64901b",
+              "url": "/api/media/1c36288c-51b3-515a-9f43-43b1fc695a10",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/775b74be-f727-5321-92fc-277796d3e692",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/7ed523b6-c618-54be-9461-286ad4948547",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/a5401c1d-c99e-5eea-8791-5079d40a20af",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/c72c8e4c-f153-55e6-b5ed-9cff40770d2f",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/d453026e-bff0-56cf-a3a2-fe248db3e190",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/ca9c312b-e32d-5619-93a1-139aac793cbf",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/13067e80-4205-57c8-a059-eaf2426b9e2a",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/5c40671c-ea12-5566-869e-afb130cffccd",
+              "mn": "",
+              "en": ""
+            },
+            {
+              "url": "/api/media/ef628f43-284c-5511-a3e6-0cb584a23fde",
               "mn": "",
               "en": ""
             }
-          ],
-          "openLicense": {
-            "authors": "Simon ‘Gee’ Giraudot, Ptilouk.net Éditions https://editions.ptilouk.net/superfluous/; Mongolian translation and text-only typesetting by Gomboo, AI-assisted; original art retained.",
-            "code": "CC BY-SA 2.0 France",
-            "url": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
-            "source": "https://grisebouille.net/en/s01e09/"
-          }
-        }
-      ]
-    },
-    {
-      "mn": "Сайхан сэтгэлт чоно Вүфл",
-      "en": "Wuffle the Big Nice Wolf",
-      "description": "Сайхан сэтгэлтэй чоно Вүфл болон найзуудын өдөр тутмын хөгжилтэй адал явдал. Piti Yindee-ийн өнгөт вебкомик, 2012–2017 оны долоо хоногийн бүтээлүүд. Эх зураг CC0.",
-      "descriptionEn": "Piti Yindee’s colour weekly comic (2012–2017), original public archive, CC0 1.0. AI-assisted Mongolian translation.",
-      "genres": [
-        "comedy",
-        "adventure"
-      ],
-      "status": "ongoing",
-      "mature": false,
-      "demo": false,
-      "vipOnly": true,
-      "coverArtwork": "original-layout",
-      "id": "32c08863-39b6-5bfb-b32a-5dba3cd5f5f9",
-      "cover": "/api/media/21aefc3b-71e9-5610-b033-042d8e7c4f9f",
-      "openLicense": {
-        "authors": "Piti Yindee (creator); preserve original per-page credit; Mongolian translation/typesetting with AI assistance. First published 14 Feb 2012: https://wufflecomics.tumblr.com/post/17586701078/wuffles-valentines-day-comic-special-thanks/",
-        "code": "CC0 1.0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "source": "https://www.patreon.com/pitiyindee/posts/wuffle-big-nice-73370123"
-      },
-      "chapters": [
-        {
-          "id": "63f040e3-ba81-5af2-a374-3e4e1f7a883a",
-          "number": 9,
-          "name": "Бөмбөлөг болсон зараа",
-          "nameEn": "Balloon Hedgehog",
-          "publishedAt": 1798790368861,
-          "pages": [
-            {
-              "url": "/api/media/ebcbc6ce-e81f-5779-9730-6971da7eb05a",
-              "mn": "",
-              "en": ""
-            }
-          ],
-          "openLicense": {
-            "authors": "Guts, Piti Yindee, Leonard Kirke (story); Piti Yindee (character art/color), Mik (backgrounds), Leonard Kirke (script/proofreading). Original wordless comic, exact source image and credits retained; Mongolian title by Gomboo.",
-            "code": "CC0 1.0",
-            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "source": "https://www.patreon.com/pitiyindee/posts/wuffle-big-nice-73370123"
-          }
+          ]
         }
       ]
     }
   ],
-  "tokenHash": "35e29e48936e47fe179197177fbdda67032c461ab68af0e3d0c5a10dd9aec1ce",
-  "expires": 1798797568
+  "tokenHash": "6431ef3bdea47597248d658cc4f0969a1b9e835927b88a9a216e5bd29c372825",
+  "expires": 1798829934
 }
