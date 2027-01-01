@@ -1,148 +1,52 @@
 {
   "assets": {
-    "7f3be99b-9ecf-5bc9-a9e1-1ca63690641d": {
-      "bytes": 235595,
-      "sha256": "51f90a7f43ab9341e00715c2a8756119aee025820c230dfe8a14b257c198f263"
+    "c5ee8ec9-a24c-58ed-b550-38318683f293": {
+      "bytes": 157439,
+      "sha256": "7c1a86bf5e6e507de62007cf31a6bb8c2cd9529a115cad91cc4a7d72f2074858"
     },
-    "07b6d54e-ba7a-57fc-a45a-6599c01acf22": {
-      "bytes": 166237,
-      "sha256": "f107b0a5b4d15752b4814c0356939618dd191e092b1937c5b42c7a55297fd9d8"
+    "7a6ab4fa-9c43-56da-b2da-c3f3bd916035": {
+      "bytes": 167101,
+      "sha256": "5cb1bfcbf86ff579fc1fe7a6c46750414e975b6479ba06ac4cfa48301e0fd381"
     },
-    "e808a194-d678-574b-a272-40b0465832e5": {
-      "bytes": 184743,
-      "sha256": "31f3a22f7a05e3c2f090e5288e54398170760457c37eae91ada6906d3a9e95de"
+    "84dd08c2-096e-5b0d-9e7b-3c463e7de8de": {
+      "bytes": 255486,
+      "sha256": "525d142707eecd6ee42ddf3a6ae2ac00db3de23613429a08d8b5db0d2de620df"
     },
-    "96294a5e-764b-50b8-b970-7e7fb73b6410": {
-      "bytes": 139360,
-      "sha256": "45835538e542348be84f1b01fa5840a172de2721f4765f87cd83c00fec1d69c8"
+    "c22aedc3-14e6-5787-85b9-a6b511f2915a": {
+      "bytes": 179170,
+      "sha256": "850aff3f56fd8d646d267a8c119266b571c1e8230137e2641bac64238a710c59"
     },
-    "bdc284da-f162-5b35-9d22-bfe608d7ad5e": {
-      "bytes": 207144,
-      "sha256": "be98af48f7ae9f0fea1dd4ce4c800e3e2267d922bd360a54d0974f5ac984240c"
+    "7817ae21-0b7e-5bde-9112-379b53c01a4b": {
+      "bytes": 171049,
+      "sha256": "caf83c82e50a67e5478342f1f4e7d247cd73cf184bb89b2e2c15acf302f0d07d"
     },
-    "698b1465-a85b-5937-883b-fc87fa35eddf": {
-      "bytes": 114739,
-      "sha256": "a864a22ca8899b889f3939183aaa094ec2ebf5628a64e2c2521e9e4a28eb7ae7"
+    "61b2ac14-3caa-5031-a56a-bc7b6ab2d354": {
+      "bytes": 218857,
+      "sha256": "eb4e6eee446083ff6ea4e1a43b69474e63763bff09875a9e20ecf98a2e73504c"
     },
-    "4d68b277-7064-53dc-8b7d-cf99efe434d0": {
-      "bytes": 219409,
-      "sha256": "d0a72ac2bb98fb42fb88968b40e5dc7f6702e6e9740dce107ae952242e8b0fe0"
+    "2f441ebe-8a66-5bf2-a63b-37332501b65e": {
+      "bytes": 204963,
+      "sha256": "ea5636afb9a7670f84c55602aa21e779faa51a372d13c9d3c5320c425e4e2f4c"
     },
-    "12e14686-35b3-59b5-a616-47b6f50bd84d": {
-      "bytes": 168980,
-      "sha256": "b4c812a1ff0a0c604f0401cf10a1702e3e72b242e93d8758decee7a79550c940"
+    "ab9938dc-7563-5479-ae9f-828b12c9fbd9": {
+      "bytes": 147398,
+      "sha256": "d3a783399b198d7289f2cd8eea15e1431f574c3cdfd3f3153ed83b44e456d440"
     },
-    "551c0d54-879d-5779-85d8-42e632235d81": {
-      "bytes": 180654,
-      "sha256": "b1112f5973a0bead493a35002a69ec464a7616d483580432a448aabe9fd79222"
+    "5aa2787f-d8fb-578d-aac4-a727a1563141": {
+      "bytes": 180517,
+      "sha256": "d5e8aab1383f9d3a51ff8f2aa90679c6b9d7fd489bd558bf1dd5f2488926357d"
     },
-    "a932c926-209d-57b3-aa3e-463690ca5547": {
-      "bytes": 177995,
-      "sha256": "904a3ff3df54df7713e29884fdd41ed0f1ec07321f4f057b9c963bd5837cd199"
+    "0f41f7d9-7b41-551f-9332-7bec4a7977dc": {
+      "bytes": 200157,
+      "sha256": "c3ac6dde7bba85ee98c69d3526abbfb91d4066a2dc0c7e25c4dbfa08f00c3b1e"
     },
-    "e6e218cf-cb1b-52e8-95ec-53c4bfb3799b": {
-      "bytes": 175356,
-      "sha256": "87ad5d2b2f74314f40d977c565b2395afbdb0df46e14857d4eb17417acc3db9e"
+    "bf36b5be-c6e2-5cfd-8553-a501e89e33a4": {
+      "bytes": 207617,
+      "sha256": "026484a38b08290bcc3ea1e8da882c1bd10673ba792ebc4f37f282b0e3d2da54"
     },
-    "c8d3fb7a-3a11-50ff-bf3c-947b2db3636d": {
-      "bytes": 217864,
-      "sha256": "b266e4dd5fc14d2742e203e8e3354b082a4383a0a134b538ef469353f0ef6772"
-    },
-    "71673115-9e3a-5249-b312-c38afc606db3": {
-      "bytes": 237013,
-      "sha256": "745909448bab92d36bb661660f21aeac88f22b12629b098b2ee5bf00bb1b6ab4"
-    },
-    "f54f8331-88d5-5b9c-b2c5-50f86243f6b2": {
-      "bytes": 200576,
-      "sha256": "9f2b54dc7ce8788ce6d422cafedef49d0b3677ddb2922edd523f8007838ec66f"
-    },
-    "881b3d9a-858a-56d4-9441-84e8e1f97ecf": {
-      "bytes": 204195,
-      "sha256": "689ee54f267816f67eecdf802a2acf1d99d55dd381de46a11a9fc2c2d14fbcee"
-    },
-    "442ef14b-c062-5bb0-828f-017bc82954a6": {
-      "bytes": 179576,
-      "sha256": "b80c2e3e3488c1f6f77a555be4f9cdc5d92224cb841aa12c4ebb8cedef3e206c"
-    },
-    "ad2c9c06-27fc-5b1e-8f77-c1c78f7c9152": {
-      "bytes": 238798,
-      "sha256": "3a9b55ce253389620b180048734e25f2037524c0367e9eb35461780a8bba59ab"
-    },
-    "f3e52c8a-3eb8-5427-9c4c-21b1079d90e1": {
-      "bytes": 172604,
-      "sha256": "2f5e331bcbd8dcf0d474273f188328936761591112b8f1e5607f4a7cb6c74b58"
-    },
-    "a4b16290-0775-5138-9143-04d7600203c8": {
-      "bytes": 166259,
-      "sha256": "5cfa2f6353420cdfefc9a9084382a3b8c80131a9306866dedb46c87d6930f17c"
-    },
-    "77eba39b-2a98-5e28-9532-3924781bf675": {
-      "bytes": 173130,
-      "sha256": "120fb38a6b87761a88fa11242d2016abb874654dab79449bb31fbdd9a576790e"
-    },
-    "cb061193-3bb2-50f4-82a5-edc8290a1ced": {
-      "bytes": 191764,
-      "sha256": "7a6c973d657a4d78bd38035d0f178a4b0ca38e4953c4af6998df500685f3a1fd"
-    },
-    "f64c946f-27fd-5607-befa-7a25e5dc727c": {
-      "bytes": 168794,
-      "sha256": "5a1ac6debd49dc1b5285e34346dc78421004479d30067006e939bb79049bbd83"
-    },
-    "ac91c980-8b61-5641-9159-f5db5b87f5cd": {
-      "bytes": 193472,
-      "sha256": "31f12269a18f7a7142ad26ea8ede2e20fd973308349f381908ac559004cc7395"
-    },
-    "63e6bda9-2fdb-5cb8-b6fc-449b076b1231": {
-      "bytes": 184002,
-      "sha256": "46a63acf1b09b1eb9db0ac8e134bf65baa68b072ca9ba1eaf0a7d5312b53a863"
-    },
-    "e0c10b94-11f6-5aa1-9674-69c4656baf12": {
-      "bytes": 193108,
-      "sha256": "7a60f1d0c3b89a2a2fbb30a7314a2a00043827f1d2dc3e85bfba5fb8ccd6ea2d"
-    },
-    "d1321d4a-079b-5a21-bd8e-2d7ca02b1c57": {
-      "bytes": 198356,
-      "sha256": "da4810ddbc2bb379f39d518183d499ae98e605ecc03f885483ca83b0ec19877a"
-    },
-    "9e5d1f8b-85d3-5b70-ae16-c161f9ab7941": {
-      "bytes": 159050,
-      "sha256": "fceba7bd30fa2dc594ffa2013a6600ffcbc3b38aa02d44c5720378d2f6e7a8e0"
-    },
-    "0917e309-55e8-5039-b1dd-7d8e0e665a1f": {
-      "bytes": 167630,
-      "sha256": "e073520acdb68bbed0a834579b877f7a64e24bde60d1bf49d16d2af7dcf3d2ec"
-    },
-    "9cf51470-f1ec-5fef-8f3d-dd1872040dda": {
-      "bytes": 184670,
-      "sha256": "e816923c3284787ece8fa5dbf1664762ea06b853a1f2ac1a719ef08d86e87280"
-    },
-    "25fcf666-4c11-503e-b684-ae855ba5e94a": {
-      "bytes": 172463,
-      "sha256": "e5f4cd0de1d1ac9f25999aa9d4c7930386964661c3492bc73db8ac412fdd0353"
-    },
-    "7f4a1a82-4b8c-525d-a857-ea06c45cb519": {
-      "bytes": 171960,
-      "sha256": "d9aacae6e0ba499961cd38a4cd3f273e5cdd11a37134a9556a26674b64619624"
-    },
-    "b8e60575-c47c-5b7f-8dd4-a9376166bcbc": {
-      "bytes": 177333,
-      "sha256": "70d3f43b66c2c268c4d6196870f50b073ab336511ebfd0826f100b08a22eb3a1"
-    },
-    "92cc5825-12d1-56ab-a919-5ebdcc12357e": {
-      "bytes": 199717,
-      "sha256": "deaa6ec0ce39135ce8eb0a3acab263a63091218347226cded604afbf95780777"
-    },
-    "7cb7f045-fb5f-5472-bc9d-aca5c5aaec4e": {
-      "bytes": 189974,
-      "sha256": "263548dbe4639492b3a44ddd3cd6d31b477f5987dc80faf1860eda7431516240"
-    },
-    "4ae82a50-5b75-53d0-b843-2fe7f88f48eb": {
-      "bytes": 179358,
-      "sha256": "d74bb0b37a4186813cdcf62b0db2ee55c797bbe4fb6fb360a1877dcf34c27438"
-    },
-    "93dcddc3-ce9f-5acb-8eda-72f46ba6e789": {
-      "bytes": 176587,
-      "sha256": "795de8dfbbe8503c137878864f732a4d1d5515e07d2a6cc5c5e0485b09820cd1"
+    "efc3e9ce-1153-54dc-9b8b-528dd903ab3f": {
+      "bytes": 198528,
+      "sha256": "1df9b38cd0fa9df9927e87582a3cc9f8e5f4e73af05036664fa44369ca3abbd9"
     }
   },
   "series": [
@@ -162,198 +66,69 @@
       "cover": "/api/media/1114e891-f633-5b53-8ab0-a0a03d4767b6",
       "chapters": [
         {
-          "id": "519fb228-a2c7-4aa8-8b89-000000000086",
-          "name": "Эхийн ач",
+          "id": "519fb228-a2c7-4aa8-8b89-000000000088",
+          "name": "Бор гэрийн өрх",
           "nameEn": "",
-          "number": 86,
-          "publishedAt": 1798847208459,
+          "number": 88,
+          "publishedAt": 1798847314338,
           "pages": [
             {
-              "url": "/api/media/7f3be99b-9ecf-5bc9-a9e1-1ca63690641d",
+              "url": "/api/media/c5ee8ec9-a24c-58ed-b550-38318683f293",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/07b6d54e-ba7a-57fc-a45a-6599c01acf22",
+              "url": "/api/media/7a6ab4fa-9c43-56da-b2da-c3f3bd916035",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/e808a194-d678-574b-a272-40b0465832e5",
+              "url": "/api/media/84dd08c2-096e-5b0d-9e7b-3c463e7de8de",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/96294a5e-764b-50b8-b970-7e7fb73b6410",
+              "url": "/api/media/c22aedc3-14e6-5787-85b9-a6b511f2915a",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/bdc284da-f162-5b35-9d22-bfe608d7ad5e",
+              "url": "/api/media/7817ae21-0b7e-5bde-9112-379b53c01a4b",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/698b1465-a85b-5937-883b-fc87fa35eddf",
+              "url": "/api/media/61b2ac14-3caa-5031-a56a-bc7b6ab2d354",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/4d68b277-7064-53dc-8b7d-cf99efe434d0",
+              "url": "/api/media/2f441ebe-8a66-5bf2-a63b-37332501b65e",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/12e14686-35b3-59b5-a616-47b6f50bd84d",
+              "url": "/api/media/ab9938dc-7563-5479-ae9f-828b12c9fbd9",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/551c0d54-879d-5779-85d8-42e632235d81",
+              "url": "/api/media/5aa2787f-d8fb-578d-aac4-a727a1563141",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/a932c926-209d-57b3-aa3e-463690ca5547",
+              "url": "/api/media/0f41f7d9-7b41-551f-9332-7bec4a7977dc",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/e6e218cf-cb1b-52e8-95ec-53c4bfb3799b",
+              "url": "/api/media/bf36b5be-c6e2-5cfd-8553-a501e89e33a4",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/c8d3fb7a-3a11-50ff-bf3c-947b2db3636d",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/71673115-9e3a-5249-b312-c38afc606db3",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/f54f8331-88d5-5b9c-b2c5-50f86243f6b2",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/881b3d9a-858a-56d4-9441-84e8e1f97ecf",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/442ef14b-c062-5bb0-828f-017bc82954a6",
-              "mn": "",
-              "en": ""
-            }
-          ]
-        },
-        {
-          "id": "519fb228-a2c7-4aa8-8b89-000000000087",
-          "name": "Дэв тэнгэрийн хэрэг",
-          "nameEn": "",
-          "number": 87,
-          "publishedAt": 1798847208626,
-          "pages": [
-            {
-              "url": "/api/media/ad2c9c06-27fc-5b1e-8f77-c1c78f7c9152",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/f3e52c8a-3eb8-5427-9c4c-21b1079d90e1",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/a4b16290-0775-5138-9143-04d7600203c8",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/77eba39b-2a98-5e28-9532-3924781bf675",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/cb061193-3bb2-50f4-82a5-edc8290a1ced",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/f64c946f-27fd-5607-befa-7a25e5dc727c",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/ac91c980-8b61-5641-9159-f5db5b87f5cd",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/63e6bda9-2fdb-5cb8-b6fc-449b076b1231",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/e0c10b94-11f6-5aa1-9674-69c4656baf12",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/d1321d4a-079b-5a21-bd8e-2d7ca02b1c57",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/9e5d1f8b-85d3-5b70-ae16-c161f9ab7941",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/0917e309-55e8-5039-b1dd-7d8e0e665a1f",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/9cf51470-f1ec-5fef-8f3d-dd1872040dda",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/25fcf666-4c11-503e-b684-ae855ba5e94a",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/7f4a1a82-4b8c-525d-a857-ea06c45cb519",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/b8e60575-c47c-5b7f-8dd4-a9376166bcbc",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/92cc5825-12d1-56ab-a919-5ebdcc12357e",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/7cb7f045-fb5f-5472-bc9d-aca5c5aaec4e",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/4ae82a50-5b75-53d0-b843-2fe7f88f48eb",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/93dcddc3-ce9f-5acb-8eda-72f46ba6e789",
+              "url": "/api/media/efc3e9ce-1153-54dc-9b8b-528dd903ab3f",
               "mn": "",
               "en": ""
             }
@@ -362,6 +137,6 @@
       ]
     }
   ],
-  "tokenHash": "f57cb9d22a767a8e9a7d0256f363c393d52630d099540c5393b3256be0891d5a",
-  "expires": 1798854408
+  "tokenHash": "b146cb1fad863debadeb12f83fb8fd59c41c1a7d5dceb7067ac30d5cd8b88101",
+  "expires": 1798854514
 }
