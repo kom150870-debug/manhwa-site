@@ -34,11 +34,12 @@ test('fixed mirror batch cannot overwrite or publish before every exact asset is
 
 
 
-test('production MNT batch 41–43 includes exact reviewed complete free chapters',()=>{
+
+test('production MNT batch 44–46 includes exact reviewed complete free chapters',()=>{
  assert.equal(config.series.length,1);assert.equal(Object.keys(config.assets).length,36);
  assert.match(config.tokenHash,/^[a-f0-9]{64}$/);assert.equal(config.token,undefined);
  const s=config.series[0];assert.equal(s.id,'5db63bcb-26f4-44f9-acd6-79a87fde9c3e');assert.equal(s.vipOnly,false);assert.equal(s.mature,false);
- assert.deepEqual(s.chapters.map(c=>c.number),[41, 42, 43]);
+ assert.deepEqual(s.chapters.map(c=>c.number),[44, 45, 46]);
  assert.deepEqual(s.chapters.map(c=>c.pages.length),[12, 12, 12]);
  const ids=new Set();for(const c of s.chapters)for(const page of c.pages){const id=page.url.split('/').at(-1);assert.ok(config.assets[id]);ids.add(id)}assert.equal(ids.size,36);
 });
