@@ -1,359 +1,171 @@
 {
   "assets": {
-    "06178917-da06-5846-a5fb-0cce7f68aa13": {
-      "bytes": 354005,
-      "sha256": "1b54e8278e226b63c3961fce3eba1c4578bfa37a60e70a78f86fd152dc9ee086"
+    "e8762038-2894-58aa-b2fb-ac0dae0aa08a": {
+      "bytes": 583133,
+      "sha256": "b85c2b54f1f2617700e02205bd7c3a9ba79f254ae788cbb82a80ed09b07d9cf6"
     },
-    "98101192-ad6d-5aab-9850-4018311837ee": {
-      "bytes": 304182,
-      "sha256": "db3a2abd1b2779602f000c45337c4524a962d05605e0870a0e8df5c3c9f760f5"
+    "4f4da56d-11cc-551f-992f-31ce45f4325d": {
+      "bytes": 538326,
+      "sha256": "78414a797e4e0a10a169f9b96c4288aaa0fcf06dee873ab6ea774d0f735c31b5"
     },
-    "b0ad3121-de0a-5ddf-bc0d-88c9613e6000": {
-      "bytes": 319105,
-      "sha256": "2f1b65d515a7e31ea6495a1cef660ba9b8ba0ff99e0d5147315be6966040cf64"
+    "02cde9a1-1c7a-5e60-b417-aa3567044362": {
+      "bytes": 586308,
+      "sha256": "8a087b3f4a409f61bcbb39c4c7ed44b4630daa09cfd4548ccf5ec4e45bd320bb"
     },
-    "c2348281-0f30-57d7-b4f2-31b887648957": {
-      "bytes": 331394,
-      "sha256": "e66a6b80410e460280cc0f98baeb6b0e8225e5f96c13c57974c21f89825dd85e"
+    "fe314ba3-49a4-5348-b584-0ed49e3f8ad1": {
+      "bytes": 486715,
+      "sha256": "34db76a6c9754782d99b23ca05cc67ba1f5ef0e59b7a93a195de95ff6f1e1e9e"
     },
-    "9a96f9f0-343e-524d-9b82-686fc21a9418": {
-      "bytes": 283089,
-      "sha256": "8ae830da0caa4c9ebe6038eb7216d7f0cbaacd0b63fb51ca6176f0ccbe02e694"
+    "d027d7d6-f9de-50af-96a2-cb6924b49fde": {
+      "bytes": 475952,
+      "sha256": "267809e7295927eb62ffe32d6ee16ecf491e29bae4842c24882f4bb2692da50f"
     },
-    "a6e7c5aa-2e89-530e-beb2-2f61dd8f31d8": {
-      "bytes": 332035,
-      "sha256": "b68d083d0a5eafb5ded644ea88aa564dafedde958351f8719906bb14d11533e8"
+    "5eb5151e-5616-5a0e-94df-c4c4f9837872": {
+      "bytes": 583595,
+      "sha256": "510de36111186af6185dd1faa2a266938505ac152b3d7299d869e3fb9cf7738c"
     },
-    "268cf7a1-bd4b-53b0-bcb4-1f2df2dbcd2f": {
-      "bytes": 277879,
-      "sha256": "377aa2dc8fee68f05c4ef0661965afa51112102cb07bf0d2f9b3afae338b42e2"
+    "13362b1b-9ff2-52ea-a83e-7469f6c1518e": {
+      "bytes": 585879,
+      "sha256": "8690f0741adc672c88c851272246619fe8ac072b9d9ba1b4f9f68d8b3cf7a541"
     },
-    "6db70789-d3cf-5d98-a3a7-8c6c7b984491": {
-      "bytes": 363051,
-      "sha256": "f3806b97d4ef37011e5523b95385f038f492e17e1816d77cf1399a246118d5c6"
+    "5077e87c-8fe0-5800-8887-ed6463aead13": {
+      "bytes": 510625,
+      "sha256": "655d94067586aa834c0193fa930a36878e5b0100daa8ff9ed5a7c11a8468a412"
     },
-    "31542011-56c8-5049-af79-3195546737d8": {
-      "bytes": 332305,
-      "sha256": "8a5c27871a87b88c12f67e0d863850ce34e851eaf74d7c84834d58d8efbd9ee5"
+    "83aee0f1-2369-5005-9131-1e6c7ac9b5ab": {
+      "bytes": 553213,
+      "sha256": "c25d798775fe726e590745fa1fd1aad1d62f9ce37ec895b79c49e9e0cf440cd2"
     },
-    "f4cda5ce-76fe-58a1-ab4b-9d729b59b35e": {
-      "bytes": 315917,
-      "sha256": "55c399117ea9b46f55312de4930a373f34d7c21cab4659afe16421144c982ead"
+    "c0f6724d-2793-51f8-bf43-929c0753c263": {
+      "bytes": 569137,
+      "sha256": "9ce2561c6bf4a45e0de3812383ed5146303f92f6a97d3e698762c1f2cc178f71"
     },
-    "dc316c9d-24c3-5774-b0b5-bf8f6089fece": {
-      "bytes": 331959,
-      "sha256": "54f5927ebf73e22e10d503a6f5ca0f912ff41963a6abdef4ea54753a203645e2"
+    "2e25cda6-be4e-5f77-a70d-f2ea59cb8802": {
+      "bytes": 582461,
+      "sha256": "a2b639b1ebedf1bc49ffeeb4bc93da3828bfb05fa6eeeba61052a8f9909d6a36"
     },
-    "6e5df8a2-3409-5668-8f48-8fceb2051807": {
-      "bytes": 368607,
-      "sha256": "30a1896d81e2f6af09bdb5ade664e0489caf8a9d461820040a1aec3b23f07e5c"
+    "334a2686-3867-5971-ab1f-ad8e103eafaa": {
+      "bytes": 487679,
+      "sha256": "b0053ac7315c132bc2a2b2961074069d26c2bf792a1349a9135ec7a68c880139"
     },
-    "bdc7484d-9478-580d-9851-9373a566e9e8": {
-      "bytes": 388586,
-      "sha256": "ed680f32fa84d3ffa4314dfdddebacbfa2b3f0c1ec31a95a172d8252e39601d3"
+    "f2429a2d-48f8-5a45-989a-11379b84d98d": {
+      "bytes": 623772,
+      "sha256": "b2e4e8bfa8863d4232f3e817ede45692cc025cd818767488202e2117beee70be"
     },
-    "52df17ab-b36f-54a3-b3da-d9ca5130baab": {
-      "bytes": 339793,
-      "sha256": "cc2441719e8c9b45c4a8270f1bb0f6fd8614ecec75171dc99e0094017c43f30f"
+    "b57f093f-ee54-51ce-8f7c-2a3e247a3fe9": {
+      "bytes": 425563,
+      "sha256": "c53ace5013e29e306302e618d7c04f38d411d17462a91c727067fd28013e3788"
     },
-    "b16fe994-b8d4-5289-8efd-64655e19cd40": {
-      "bytes": 309076,
-      "sha256": "d4f6ea75bee650bfabab85d94426800313c67625949907a224769b210d4c6eb7"
+    "946e244a-0c1a-5083-bd96-d9cda99cb5fd": {
+      "bytes": 500357,
+      "sha256": "ddb932d8703740219e25001d8142b4e695bcc75d742db89c9ca63872d8f7647e"
     },
-    "897a68fd-84b2-50f2-ae1c-a95a04eecc1e": {
-      "bytes": 355628,
-      "sha256": "a8676fd22bf002fd82d678f8bb5db8b8b15e7e10b1a21dedbe94cfd9ef90d7b8"
-    },
-    "664bb55e-d27f-53ea-bba0-3310fe136c49": {
-      "bytes": 389643,
-      "sha256": "455ebd7510d84471fe79ed7a48d7b7cf34c54ef68348415e8540dfff9daa2484"
-    },
-    "302265b1-93b9-5cf9-a008-734922b6ca4f": {
-      "bytes": 321546,
-      "sha256": "a008a34c085daf558a951ead45fbdf6bea6d87bddc038253d67ea3a7386aae98"
-    },
-    "59f24108-6fcc-59ea-8205-f2be3b3721ae": {
-      "bytes": 328848,
-      "sha256": "a3e40d087830d5952667a9fb7e8faed04189ab54d3a75e5ade6a88ce28051bf8"
-    },
-    "511b9f16-5771-589b-bdf8-719f08b4d92a": {
-      "bytes": 346427,
-      "sha256": "00f4d4e874a68c34766916130861640205808284bc86b12f86cca097828ebc23"
-    },
-    "c9a81ad0-05b7-5041-8d6f-e23de253328e": {
-      "bytes": 305014,
-      "sha256": "699def9a4968ccf9e5c298c97213e55f47ac1c09171c525fa7c89777cbb1d22b"
-    },
-    "7bf6ccdd-416e-550e-885d-0829b54ae9fd": {
-      "bytes": 354457,
-      "sha256": "96424afdf79cbbb703114a3089fbf7b74501249903598b2e44a926da82566f02"
-    },
-    "97b0ce52-1d65-5ac4-b1be-6f2660966885": {
-      "bytes": 359881,
-      "sha256": "46b7ef63a24463dbe13b91d127710b082e1e75242358609d21992ae6277cfc0d"
-    },
-    "83fff9ef-4303-5617-94aa-1f20a78fa7ce": {
-      "bytes": 383507,
-      "sha256": "cbb11fd427c2a460c6985c26b22fc0ebd039494be15f285c90f60611f6f9f479"
-    },
-    "546a5006-a079-5a97-b600-ff41c801f2df": {
-      "bytes": 402605,
-      "sha256": "431e8c79a287f33f5e92d383115be96cbd34d0dda7273bc813d563996a090313"
-    },
-    "9de97f59-b00f-57c4-b0d0-9e86036243c0": {
-      "bytes": 343910,
-      "sha256": "8b65dd8be9b76dee2d663172be6eac536e31e1e20689ecfebd4d83b505eed45f"
-    },
-    "2e91aec8-ecc2-5541-92fb-a3e97613939b": {
-      "bytes": 355009,
-      "sha256": "e5ef4f594f9961d11a20d4b6ac91c193036517fdd902400e9e578f4f5115a309"
-    },
-    "70d44db1-d306-5d4c-b6f7-511ed3f81021": {
-      "bytes": 355961,
-      "sha256": "7faefd4fc113b345f4b3deca7ec19279ecce0d5334f784bebf01f67aec26b6bb"
-    },
-    "8cf610b5-e1e0-5eef-8e25-8cf771b84110": {
-      "bytes": 340463,
-      "sha256": "c5f6359b126a8d7a0995303abce2abd0316a63867d0ab344d54f9c456e7f7566"
-    },
-    "66574b49-dbb5-56c3-98a1-447b24e299bd": {
-      "bytes": 285216,
-      "sha256": "477fb17e827baa8535b1b9c7f0b871fe99fdf205c6ff16c6f3d930ce50297350"
-    },
-    "482284ea-9e2f-5746-83a3-597a76593691": {
-      "bytes": 318888,
-      "sha256": "40d6beabf7311733b0fc16623b2d9932163b423655eaa283bf94da892df2ba57"
-    },
-    "e8e07bb2-6ecd-5255-b308-0d2148f72cf7": {
-      "bytes": 310873,
-      "sha256": "275e79aefc1a88d813dd931d12df10385fd84d3619cc6ebaa75dbe296a9047cb"
-    },
-    "691bc6cf-20cc-525d-b467-d6e61f144e40": {
-      "bytes": 371347,
-      "sha256": "f63f8a15c73d0fbfbab9b8dace1e506b2f26f02c09160a62fdbf6b3df23f26d5"
-    },
-    "b369d996-ce1f-5300-83c9-9e8e71b46602": {
-      "bytes": 357089,
-      "sha256": "851c41281adbc06386384dc6cf326e1710a4a789714166c52a3fa5f9d0933cf6"
-    },
-    "4ab46242-6da0-594a-9341-76df0e44fc87": {
-      "bytes": 348551,
-      "sha256": "2b65c2cc0407ccc3c936368adc65675f67e1742b536ee7d9f6d000bf7af8bce6"
-    },
-    "684475e2-6877-578a-b96d-58b163a78bd6": {
-      "bytes": 355148,
-      "sha256": "860534e43a176b1abd1ef240a4505053308a79cb5cc515396903d8f0079fb778"
+    "8a23e27e-2e61-5314-a832-9d2bc7f46a94": {
+      "bytes": 584438,
+      "sha256": "ce6ed96b0c4d2eba9d3a1daf5683fbede62dece93730559323c885ca79c2ca6f"
     }
   },
   "series": [
     {
-      "id": "5db63bcb-26f4-44f9-acd6-79a87fde9c3e",
-      "mn": "Монголын нууц товчоо",
-      "en": "The Secret History of the Mongols",
-      "description": "Монголын нууц товчооны үйл явдлыг эхийн дарааллаар өгүүлсэн МӨР-ийн монгол хэл дээрх манхва. Зураг бүрийн өгүүлэмжээс өвийн үгсийг утгатай нь уншаарай.",
-      "descriptionEn": "An illustrated Mongolian-language adaptation of The Secret History of the Mongols.",
+      "id": "11a65ca7-4fce-5ac3-b5c4-43c100152730",
+      "mn": "Жангар: Бумбын орны баатар",
+      "en": "Jangar: Hero of Bumba",
+      "description": "Ойрад монголын уламжлалт Жангар баатарлаг туулийн үйл явдлыг өөрийн зураг, монгол найруулгаар бүтээсэн манхва. Түүхэн баримт бус туулийн өгүүлэмж. Эхийн уламжлал: «Жангар» (1963 оны хэвлэмэл эхийн оршил). Монгол Манхвагийн эх бүтээл.",
+      "descriptionEn": "Original illustrated adaptation of the traditional Oirat-Mongol heroic epic, not historical fact.",
       "genres": [
+        "fantasy",
         "adventure"
       ],
       "status": "ongoing",
-      "mature": false,
       "demo": false,
+      "mature": false,
       "vipOnly": false,
-      "cover": "/api/media/1114e891-f633-5b53-8ab0-a0a03d4767b6",
+      "cover": "/api/media/98e7f6c1-4949-59cf-8a9c-44e732cd9bf2",
       "chapters": [
         {
-          "id": "519fb228-a2c7-4aa8-8b89-000000000111",
-          "name": "Өртөө, усны буян",
+          "id": "d6912285-db17-557a-b2ad-592799a2d902",
+          "name": "Хонгорын аян",
           "nameEn": "",
-          "number": 111,
-          "publishedAt": 1798848478615,
+          "number": 10,
+          "publishedAt": 1798862251693,
           "pages": [
             {
-              "url": "/api/media/06178917-da06-5846-a5fb-0cce7f68aa13",
+              "url": "/api/media/e8762038-2894-58aa-b2fb-ac0dae0aa08a",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/98101192-ad6d-5aab-9850-4018311837ee",
+              "url": "/api/media/4f4da56d-11cc-551f-992f-31ce45f4325d",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/b0ad3121-de0a-5ddf-bc0d-88c9613e6000",
+              "url": "/api/media/02cde9a1-1c7a-5e60-b417-aa3567044362",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/c2348281-0f30-57d7-b4f2-31b887648957",
+              "url": "/api/media/fe314ba3-49a4-5348-b584-0ed49e3f8ad1",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/9a96f9f0-343e-524d-9b82-686fc21a9418",
+              "url": "/api/media/d027d7d6-f9de-50af-96a2-cb6924b49fde",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/a6e7c5aa-2e89-530e-beb2-2f61dd8f31d8",
+              "url": "/api/media/5eb5151e-5616-5a0e-94df-c4c4f9837872",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/268cf7a1-bd4b-53b0-bcb4-1f2df2dbcd2f",
+              "url": "/api/media/13362b1b-9ff2-52ea-a83e-7469f6c1518e",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/6db70789-d3cf-5d98-a3a7-8c6c7b984491",
+              "url": "/api/media/5077e87c-8fe0-5800-8887-ed6463aead13",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/31542011-56c8-5049-af79-3195546737d8",
+              "url": "/api/media/83aee0f1-2369-5005-9131-1e6c7ac9b5ab",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/f4cda5ce-76fe-58a1-ab4b-9d729b59b35e",
+              "url": "/api/media/c0f6724d-2793-51f8-bf43-929c0753c263",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/dc316c9d-24c3-5774-b0b5-bf8f6089fece",
+              "url": "/api/media/2e25cda6-be4e-5f77-a70d-f2ea59cb8802",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/6e5df8a2-3409-5668-8f48-8fceb2051807",
+              "url": "/api/media/334a2686-3867-5971-ab1f-ad8e103eafaa",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/bdc7484d-9478-580d-9851-9373a566e9e8",
+              "url": "/api/media/f2429a2d-48f8-5a45-989a-11379b84d98d",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/52df17ab-b36f-54a3-b3da-d9ca5130baab",
+              "url": "/api/media/b57f093f-ee54-51ce-8f7c-2a3e247a3fe9",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/b16fe994-b8d4-5289-8efd-64655e19cd40",
+              "url": "/api/media/946e244a-0c1a-5083-bd96-d9cda99cb5fd",
               "mn": "",
               "en": ""
             },
             {
-              "url": "/api/media/897a68fd-84b2-50f2-ae1c-a95a04eecc1e",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/664bb55e-d27f-53ea-bba0-3310fe136c49",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/302265b1-93b9-5cf9-a008-734922b6ca4f",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/59f24108-6fcc-59ea-8205-f2be3b3721ae",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/511b9f16-5771-589b-bdf8-719f08b4d92a",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/c9a81ad0-05b7-5041-8d6f-e23de253328e",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/7bf6ccdd-416e-550e-885d-0829b54ae9fd",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/97b0ce52-1d65-5ac4-b1be-6f2660966885",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/83fff9ef-4303-5617-94aa-1f20a78fa7ce",
-              "mn": "",
-              "en": ""
-            }
-          ]
-        },
-        {
-          "id": "519fb228-a2c7-4aa8-8b89-000000000112",
-          "name": "Дөрвөн үйл, дөрвөн гэм",
-          "nameEn": "",
-          "number": 112,
-          "publishedAt": 1798848478735,
-          "pages": [
-            {
-              "url": "/api/media/546a5006-a079-5a97-b600-ff41c801f2df",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/9de97f59-b00f-57c4-b0d0-9e86036243c0",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/2e91aec8-ecc2-5541-92fb-a3e97613939b",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/70d44db1-d306-5d4c-b6f7-511ed3f81021",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/8cf610b5-e1e0-5eef-8e25-8cf771b84110",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/66574b49-dbb5-56c3-98a1-447b24e299bd",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/482284ea-9e2f-5746-83a3-597a76593691",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/e8e07bb2-6ecd-5255-b308-0d2148f72cf7",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/691bc6cf-20cc-525d-b467-d6e61f144e40",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/b369d996-ce1f-5300-83c9-9e8e71b46602",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/4ab46242-6da0-594a-9341-76df0e44fc87",
-              "mn": "",
-              "en": ""
-            },
-            {
-              "url": "/api/media/684475e2-6877-578a-b96d-58b163a78bd6",
+              "url": "/api/media/8a23e27e-2e61-5314-a832-9d2bc7f46a94",
               "mn": "",
               "en": ""
             }
@@ -362,6 +174,6 @@
       ]
     }
   ],
-  "tokenHash": "91ee1f3d0d04728d91b915ef2029c347d36215e22c78fb9bb22e9f764a33925c",
-  "expires": 1798855678
+  "tokenHash": "fd28c59dc6569653b3f16b1bf66f96ebfacd27b5a287f45da13a97746f2510fe",
+  "expires": 1798869451
 }
